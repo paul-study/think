@@ -1,0 +1,254 @@
+[
+  {
+    "id": "cognitive-bias",
+    "title": "Check for cognitive bias",
+    "type": "skill",
+    "category": "Decision Making",
+    "tags": [
+      "bias",
+      "judgment"
+    ],
+    "summary": "Cognitive biases are systematic tendencies that can influence how people interpret information and make judgments.",
+    "keyTakeaway": "Consider how your first interpretation might be wrong.",
+    "actionSteps": [
+      "Write your initial conclusion and the evidence behind it.",
+      "List one alternative explanation.",
+      "Identify information that would distinguish the two explanations."
+    ],
+    "timeMinutes": 10,
+    "difficulty": "Easy",
+    "sourceName": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cognitive_bias"
+  },
+  {
+    "id": "opportunity-cost",
+    "title": "Name the opportunity cost",
+    "type": "action",
+    "category": "Decision Making",
+    "tags": [
+      "tradeoffs",
+      "economics"
+    ],
+    "summary": "Opportunity cost is the value of the next-best alternative given up when a choice is made.",
+    "keyTakeaway": "Compare a choice with the best realistic alternative, not with doing everything.",
+    "actionSteps": [
+      "List the option you favor and its strongest alternative.",
+      "Write what you would give up by choosing each.",
+      "Choose based on the tradeoff that matters most now."
+    ],
+    "timeMinutes": 10,
+    "difficulty": "Easy",
+    "sourceName": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Opportunity_cost"
+  },
+  {
+    "id": "thinking-fast-and-slow",
+    "title": "Thinking, Fast and Slow",
+    "type": "book",
+    "category": "Decision Making",
+    "tags": [
+      "judgment",
+      "bias"
+    ],
+    "summary": "An exploration of intuitive and deliberate thinking and the biases that can affect judgment.",
+    "keyTakeaway": "Slow down for decisions that are consequential or hard to reverse.",
+    "actionSteps": [
+      "Identify a decision with meaningful consequences.",
+      "Write your initial answer, then look for disconfirming evidence.",
+      "Ask someone with a different perspective to review your reasoning."
+    ],
+    "timeMinutes": 15,
+    "difficulty": "Medium",
+    "sourceName": "Open Library",
+    "sourceUrl": "https://openlibrary.org/search?title=Thinking%2C+Fast+and+Slow&author=Daniel+Kahneman"
+  },
+  {
+    "id": "emergency-fund",
+    "title": "Start an emergency fund",
+    "type": "action",
+    "category": "Personal Finance",
+    "tags": [
+      "saving",
+      "resilience"
+    ],
+    "summary": "An emergency fund is money set aside for unexpected expenses or interruptions to income.",
+    "keyTakeaway": "A small accessible buffer can reduce the need for expensive borrowing.",
+    "actionSteps": [
+      "Estimate one likely unexpected expense.",
+      "Choose a separate, accessible place to save.",
+      "Set a manageable recurring transfer and review it monthly."
+    ],
+    "timeMinutes": 15,
+    "difficulty": "Easy",
+    "sourceName": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Emergency_fund"
+  },
+  {
+    "id": "compound-interest",
+    "title": "Understand compound interest",
+    "type": "skill",
+    "category": "Personal Finance",
+    "tags": [
+      "interest",
+      "saving"
+    ],
+    "summary": "Compound interest is calculated on accumulated interest as well as the original principal; it can work for savings or against borrowers.",
+    "keyTakeaway": "Rate, time, fees, and debt costs all matter.",
+    "actionSteps": [
+      "Write down the rate and compounding period for one account or debt.",
+      "Estimate how the balance changes over a year.",
+      "Compare fees and alternatives before making a financial decision."
+    ],
+    "timeMinutes": 15,
+    "difficulty": "Easy",
+    "sourceName": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Compound_interest"
+  },
+  {
+    "id": "psychology-of-money",
+    "title": "The Psychology of Money",
+    "type": "book",
+    "category": "Personal Finance",
+    "tags": [
+      "behavior",
+      "saving"
+    ],
+    "summary": "A collection of essays about how behavior, uncertainty, and personal circumstances shape financial choices.",
+    "keyTakeaway": "A plan you can stick with matters as well as a calculation.",
+    "actionSteps": [
+      "Write one financial goal and why it matters.",
+      "Choose a small saving or debt-repayment habit that fits your budget.",
+      "Set a date to review the plan and adapt it."
+    ],
+    "timeMinutes": 15,
+    "difficulty": "Easy",
+    "sourceName": "Open Library",
+    "sourceUrl": "https://openlibrary.org/search?title=The+Psychology+of+Money&author=Morgan+Housel"
+  },
+  {
+    "id": "mindfulness",
+    "title": "Practice a mindful pause",
+    "type": "skill",
+    "category": "Mindfulness",
+    "tags": [
+      "awareness",
+      "stress"
+    ],
+    "summary": "Mindfulness practices involve paying attention to present experience with an open, nonjudgmental attitude.",
+    "keyTakeaway": "Noticing a thought does not require acting on it.",
+    "actionSteps": [
+      "Sit comfortably and notice your breathing for one minute.",
+      "When attention wanders, gently bring it back.",
+      "Name one sensation or feeling without judging it."
+    ],
+    "timeMinutes": 5,
+    "difficulty": "Easy",
+    "sourceName": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mindfulness"
+  },
+  {
+    "id": "breathing-exercise",
+    "title": "Slow your breathing",
+    "type": "action",
+    "category": "Mindfulness",
+    "tags": [
+      "breathing",
+      "calm"
+    ],
+    "summary": "Breathing exercises deliberately adjust the rhythm of breathing and are used in many relaxation practices.",
+    "keyTakeaway": "A comfortable, slower rhythm can be a useful pause.",
+    "actionSteps": [
+      "Sit comfortably and relax your shoulders.",
+      "Breathe gently at a comfortable pace for one minute.",
+      "Stop if you feel dizzy or uncomfortable and return to normal breathing."
+    ],
+    "timeMinutes": 5,
+    "difficulty": "Easy",
+    "sourceName": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Breathing_exercise"
+  },
+  {
+    "id": "wherever-you-go",
+    "title": "Wherever You Go, There You Are",
+    "type": "book",
+    "category": "Mindfulness",
+    "tags": [
+      "attention",
+      "meditation"
+    ],
+    "summary": "A collection of reflections and practices introducing mindfulness in everyday life.",
+    "keyTakeaway": "Ordinary moments can be opportunities to notice your experience.",
+    "actionSteps": [
+      "Choose a routine activity such as drinking tea.",
+      "Pay attention to its sensations for one minute.",
+      "Notice distraction and return attention gently."
+    ],
+    "timeMinutes": 5,
+    "difficulty": "Easy",
+    "sourceName": "Open Library",
+    "sourceUrl": "https://openlibrary.org/search?title=Wherever+You+Go%2C+There+You+Are&author=Jon+Kabat-Zinn"
+  },
+  {
+    "id": "brainstorming",
+    "title": "Separate idea generation from selection",
+    "type": "action",
+    "category": "Creativity",
+    "tags": [
+      "ideas",
+      "brainstorming"
+    ],
+    "summary": "Brainstorming is a group or individual technique for generating ideas before evaluating them.",
+    "keyTakeaway": "Generate several options before committing to the first one.",
+    "actionSteps": [
+      "State the problem in one sentence.",
+      "List ten possible approaches without editing them.",
+      "Choose two to test against your constraints."
+    ],
+    "timeMinutes": 15,
+    "difficulty": "Easy",
+    "sourceName": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Brainstorming"
+  },
+  {
+    "id": "scamper",
+    "title": "Change an existing idea with SCAMPER",
+    "type": "skill",
+    "category": "Creativity",
+    "tags": [
+      "ideas",
+      "innovation"
+    ],
+    "summary": "SCAMPER uses prompts such as substitute, combine, adapt, modify, put to another use, eliminate, and reverse to explore alternatives.",
+    "keyTakeaway": "A concrete prompt makes a blank page less intimidating.",
+    "actionSteps": [
+      "Choose an existing product, process, or idea.",
+      "Ask what you could substitute, combine, or eliminate.",
+      "Sketch one promising variation and get feedback."
+    ],
+    "timeMinutes": 15,
+    "difficulty": "Easy",
+    "sourceName": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/SCAMPER"
+  },
+  {
+    "id": "creative-confidence",
+    "title": "Creative Confidence",
+    "type": "book",
+    "category": "Creativity",
+    "tags": [
+      "experimentation",
+      "design"
+    ],
+    "summary": "A guide to building creative confidence through experimentation, observation, and making ideas tangible.",
+    "keyTakeaway": "A small prototype can teach more than a long internal debate.",
+    "actionSteps": [
+      "Pick a problem faced by a real person.",
+      "Make a rough sketch or mock-up of one solution.",
+      "Show it to that person and ask what does not work."
+    ],
+    "timeMinutes": 30,
+    "difficulty": "Easy",
+    "sourceName": "Open Library",
+    "sourceUrl": "https://openlibrary.org/search?title=Creative+Confidence&author=Tom+Kelley"
+  }
+]

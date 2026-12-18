@@ -1,0 +1,254 @@
+[
+  {
+    "id": "systems-thinking",
+    "title": "Map a reinforcing loop",
+    "type": "action",
+    "category": "Systems Thinking",
+    "tags": [
+      "feedback",
+      "complexity"
+    ],
+    "summary": "Systems thinking looks at relationships and feedback over time rather than treating events as isolated.",
+    "keyTakeaway": "A change can feed back into the conditions that caused it.",
+    "actionSteps": [
+      "Choose a recurring problem.",
+      "Draw arrows between two or three factors that influence each other.",
+      "Look for a point where a small intervention could change the loop."
+    ],
+    "timeMinutes": 15,
+    "difficulty": "Medium",
+    "sourceName": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Systems_thinking"
+  },
+  {
+    "id": "feedback-loop",
+    "title": "Distinguish reinforcing and balancing feedback",
+    "type": "skill",
+    "category": "Systems Thinking",
+    "tags": [
+      "feedback",
+      "models"
+    ],
+    "summary": "Feedback occurs when a system’s outputs influence its future behavior; loops can amplify change or counteract it.",
+    "keyTakeaway": "Ask whether a loop accelerates a trend or pushes toward a limit.",
+    "actionSteps": [
+      "Describe a trend you have observed.",
+      "Trace one consequence back to its effect on the original trend.",
+      "Label the loop reinforcing or balancing and check your assumptions."
+    ],
+    "timeMinutes": 15,
+    "difficulty": "Medium",
+    "sourceName": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Feedback"
+  },
+  {
+    "id": "thinking-in-systems",
+    "title": "Thinking in Systems",
+    "type": "book",
+    "category": "Systems Thinking",
+    "tags": [
+      "models",
+      "feedback"
+    ],
+    "summary": "An introduction to stocks, flows, feedback loops, and the behavior of complex systems.",
+    "keyTakeaway": "Look for the structure producing a recurring pattern.",
+    "actionSteps": [
+      "Choose a system you interact with regularly.",
+      "List one stock, one inflow, and one outflow.",
+      "Consider a delay that might make the effects of change hard to see."
+    ],
+    "timeMinutes": 30,
+    "difficulty": "Medium",
+    "sourceName": "Open Library",
+    "sourceUrl": "https://openlibrary.org/search?title=Thinking+in+Systems&author=Donella+H.+Meadows"
+  },
+  {
+    "id": "habit-formation",
+    "title": "Attach a habit to an existing cue",
+    "type": "action",
+    "category": "Habits",
+    "tags": [
+      "routine",
+      "behavior"
+    ],
+    "summary": "Habit formation is the process through which a behavior becomes more automatic through repetition in a stable context.",
+    "keyTakeaway": "Make the first repetition small and tie it to a reliable cue.",
+    "actionSteps": [
+      "Choose a behavior that takes less than two minutes.",
+      "Attach it to a routine you already do.",
+      "Track each repetition for one week and adjust the cue if needed."
+    ],
+    "timeMinutes": 5,
+    "difficulty": "Easy",
+    "sourceName": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Habit"
+  },
+  {
+    "id": "goal-setting",
+    "title": "Make a goal specific",
+    "type": "skill",
+    "category": "Habits",
+    "tags": [
+      "goals",
+      "planning"
+    ],
+    "summary": "Goal-setting research studies how goals influence behavior and performance, including the role of specificity and feedback.",
+    "keyTakeaway": "Define what progress will look like and when you will review it.",
+    "actionSteps": [
+      "Rewrite a broad goal as an observable result.",
+      "Choose one action you can take this week.",
+      "Schedule a brief review and adjust the next action."
+    ],
+    "timeMinutes": 10,
+    "difficulty": "Easy",
+    "sourceName": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Goal_setting"
+  },
+  {
+    "id": "atomic-habits",
+    "title": "Atomic Habits",
+    "type": "book",
+    "category": "Habits",
+    "tags": [
+      "behavior",
+      "routine"
+    ],
+    "summary": "A practical book on making small behavioral changes and shaping the environment around them.",
+    "keyTakeaway": "Make a desired action easy to start and easy to repeat.",
+    "actionSteps": [
+      "Choose one small habit.",
+      "Place a useful cue where you will encounter it.",
+      "Remove one obstacle and record your attempts for a week."
+    ],
+    "timeMinutes": 10,
+    "difficulty": "Easy",
+    "sourceName": "Open Library",
+    "sourceUrl": "https://openlibrary.org/search?title=Atomic+Habits&author=James+Clear"
+  },
+  {
+    "id": "conflict-resolution",
+    "title": "Find the underlying interest",
+    "type": "skill",
+    "category": "Relationships",
+    "tags": [
+      "conflict",
+      "empathy"
+    ],
+    "summary": "Conflict resolution seeks ways to address disagreements while considering the interests and needs of those involved.",
+    "keyTakeaway": "The position someone states may not reveal the concern behind it.",
+    "actionSteps": [
+      "Describe the disagreement without assigning blame.",
+      "Ask what matters most to the other person and why.",
+      "Look for an option that addresses a concern on each side."
+    ],
+    "timeMinutes": 15,
+    "difficulty": "Easy",
+    "sourceName": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Conflict_resolution"
+  },
+  {
+    "id": "social-support",
+    "title": "Ask for specific support",
+    "type": "action",
+    "category": "Relationships",
+    "tags": [
+      "connection",
+      "support"
+    ],
+    "summary": "Social support can take emotional, informational, or practical forms and is shaped by the relationship and situation.",
+    "keyTakeaway": "A concrete request helps others understand how to help.",
+    "actionSteps": [
+      "Identify whether you need listening, advice, or practical help.",
+      "Ask a trusted person for one specific form of support.",
+      "Thank them and discuss what would be useful next."
+    ],
+    "timeMinutes": 10,
+    "difficulty": "Easy",
+    "sourceName": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Social_support"
+  },
+  {
+    "id": "how-to-win-friends",
+    "title": "How to Win Friends and Influence People",
+    "type": "book",
+    "category": "Relationships",
+    "tags": [
+      "connection",
+      "conversation"
+    ],
+    "summary": "A classic collection of principles for interacting with others, including genuine interest and attentive listening.",
+    "keyTakeaway": "Curiosity about another person makes conversation more reciprocal.",
+    "actionSteps": [
+      "Ask someone a sincere question about their experience.",
+      "Listen without immediately redirecting the conversation to yourself.",
+      "Follow up on one detail they shared."
+    ],
+    "timeMinutes": 10,
+    "difficulty": "Easy",
+    "sourceName": "Open Library",
+    "sourceUrl": "https://openlibrary.org/search?title=How+to+Win+Friends+and+Influence+People&author=Dale+Carnegie"
+  },
+  {
+    "id": "scientific-method",
+    "title": "Test one assumption",
+    "type": "skill",
+    "category": "Science & Critical Thinking",
+    "tags": [
+      "experiments",
+      "evidence"
+    ],
+    "summary": "The scientific method uses observation, testable explanations, and evidence to investigate questions.",
+    "keyTakeaway": "A useful test can produce a result that challenges your hypothesis.",
+    "actionSteps": [
+      "State one specific, testable prediction.",
+      "Choose an observation that could show it is wrong.",
+      "Record the result and revise your explanation if needed."
+    ],
+    "timeMinutes": 15,
+    "difficulty": "Easy",
+    "sourceName": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Scientific_method"
+  },
+  {
+    "id": "correlation-causation",
+    "title": "Question cause and correlation",
+    "type": "action",
+    "category": "Science & Critical Thinking",
+    "tags": [
+      "evidence",
+      "statistics"
+    ],
+    "summary": "A correlation describes an association; it does not by itself establish that one variable caused the other.",
+    "keyTakeaway": "Look for alternative explanations before claiming a cause.",
+    "actionSteps": [
+      "Identify the two associated variables.",
+      "List a possible confounding factor or reverse direction.",
+      "Ask what additional evidence would help distinguish explanations."
+    ],
+    "timeMinutes": 10,
+    "difficulty": "Easy",
+    "sourceName": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Correlation_does_not_imply_causation"
+  },
+  {
+    "id": "the-scout-mindset",
+    "title": "The Scout Mindset",
+    "type": "book",
+    "category": "Science & Critical Thinking",
+    "tags": [
+      "reasoning",
+      "beliefs"
+    ],
+    "summary": "A book about examining beliefs accurately rather than defending them as part of an identity.",
+    "keyTakeaway": "Treat changing your mind as an update, not a defeat.",
+    "actionSteps": [
+      "Choose a belief you hold with moderate confidence.",
+      "Write what evidence would change your mind.",
+      "Seek one credible source that might challenge it."
+    ],
+    "timeMinutes": 15,
+    "difficulty": "Medium",
+    "sourceName": "Open Library",
+    "sourceUrl": "https://openlibrary.org/search?title=The+Scout+Mindset&author=Julia+Galef"
+  }
+]

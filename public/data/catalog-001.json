@@ -1,0 +1,254 @@
+[
+  {
+    "id": "retrieval-practice",
+    "title": "Practice recalling, not just rereading",
+    "type": "skill",
+    "category": "Learning",
+    "tags": [
+      "memory",
+      "study"
+    ],
+    "summary": "Retrieval practice strengthens learning by asking you to bring information to mind rather than merely recognize it on a page.",
+    "keyTakeaway": "A short self-test exposes gaps that another reread can hide.",
+    "actionSteps": [
+      "Close your notes and write three things you remember.",
+      "Check your answers against the source and correct errors.",
+      "Revisit the missed points tomorrow."
+    ],
+    "timeMinutes": 10,
+    "difficulty": "Easy",
+    "sourceName": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Testing_effect"
+  },
+  {
+    "id": "spaced-repetition",
+    "title": "Space your review sessions",
+    "type": "action",
+    "category": "Learning",
+    "tags": [
+      "memory",
+      "review"
+    ],
+    "summary": "Spaced repetition distributes reviews over time instead of concentrating them in a single session.",
+    "keyTakeaway": "Review just as recall starts to require effort.",
+    "actionSteps": [
+      "Choose five facts or concepts to learn.",
+      "Test yourself today, then schedule another review in a few days.",
+      "Increase the interval for material you can recall reliably."
+    ],
+    "timeMinutes": 10,
+    "difficulty": "Easy",
+    "sourceName": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Spaced_repetition"
+  },
+  {
+    "id": "make-it-stick",
+    "title": "Make It Stick",
+    "type": "book",
+    "category": "Learning",
+    "tags": [
+      "study",
+      "memory"
+    ],
+    "summary": "A guide to learning strategies including retrieval, spacing, and mixing different kinds of practice.",
+    "keyTakeaway": "Effective study often feels harder than passive review.",
+    "actionSteps": [
+      "Turn one section of your notes into questions.",
+      "Answer without looking and check the results.",
+      "Mix those questions with an older topic next time."
+    ],
+    "timeMinutes": 15,
+    "difficulty": "Easy",
+    "sourceName": "Open Library",
+    "sourceUrl": "https://openlibrary.org/search?title=Make+It+Stick&author=Peter+C.+Brown"
+  },
+  {
+    "id": "implementation-intentions",
+    "title": "Make an if-then plan",
+    "type": "action",
+    "category": "Productivity",
+    "tags": [
+      "planning",
+      "habits"
+    ],
+    "summary": "An implementation intention connects a specific situation with a specific intended action.",
+    "keyTakeaway": "Decide when and where to act before the moment arrives.",
+    "actionSteps": [
+      "Pick one task you have been putting off.",
+      "Write: “If it is [time or situation], then I will [small action].”",
+      "Put the cue somewhere you will notice it."
+    ],
+    "timeMinutes": 5,
+    "difficulty": "Easy",
+    "sourceName": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Implementation_intention"
+  },
+  {
+    "id": "timeboxing",
+    "title": "Give a task a time box",
+    "type": "skill",
+    "category": "Productivity",
+    "tags": [
+      "focus",
+      "planning"
+    ],
+    "summary": "Timeboxing assigns a fixed period to an activity, making the cost of the task visible and creating a stopping point.",
+    "keyTakeaway": "A bounded work session can make starting easier.",
+    "actionSteps": [
+      "Choose one concrete outcome for the session.",
+      "Set a timer for 25 minutes and remove one distraction.",
+      "Stop when time is up and decide the next step."
+    ],
+    "timeMinutes": 30,
+    "difficulty": "Easy",
+    "sourceName": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Timeboxing"
+  },
+  {
+    "id": "deep-work",
+    "title": "Deep Work",
+    "type": "book",
+    "category": "Productivity",
+    "tags": [
+      "focus",
+      "attention"
+    ],
+    "summary": "A book about protecting uninterrupted time for cognitively demanding work.",
+    "keyTakeaway": "Protect focus deliberately instead of waiting for an empty calendar.",
+    "actionSteps": [
+      "Choose one demanding task.",
+      "Schedule an uninterrupted block and silence nonessential alerts.",
+      "Record what you completed before switching tasks."
+    ],
+    "timeMinutes": 30,
+    "difficulty": "Easy",
+    "sourceName": "Open Library",
+    "sourceUrl": "https://openlibrary.org/search?title=Deep+Work&author=Cal+Newport"
+  },
+  {
+    "id": "sleep-hygiene",
+    "title": "Build a consistent sleep routine",
+    "type": "action",
+    "category": "Health",
+    "tags": [
+      "sleep",
+      "routine"
+    ],
+    "summary": "Sleep hygiene describes everyday habits and environmental conditions that support sleep.",
+    "keyTakeaway": "Consistency and a comfortable sleep environment are useful starting points.",
+    "actionSteps": [
+      "Choose a realistic wake time you can keep most days.",
+      "Dim lights and put away stimulating work before bed.",
+      "Make the sleeping space cool, dark, and quiet where possible."
+    ],
+    "timeMinutes": 10,
+    "difficulty": "Easy",
+    "sourceName": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sleep_hygiene"
+  },
+  {
+    "id": "physical-activity",
+    "title": "Add movement to your day",
+    "type": "skill",
+    "category": "Health",
+    "tags": [
+      "movement",
+      "wellbeing"
+    ],
+    "summary": "Physical activity includes many forms of movement, from walking and household tasks to structured exercise.",
+    "keyTakeaway": "A small, repeatable movement break is a practical place to begin.",
+    "actionSteps": [
+      "Choose a movement you can do safely.",
+      "Add a ten-minute walk or equivalent activity to your calendar.",
+      "Notice how it feels and adjust the duration to your ability."
+    ],
+    "timeMinutes": 10,
+    "difficulty": "Easy",
+    "sourceName": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Physical_activity"
+  },
+  {
+    "id": "why-we-sleep",
+    "title": "Why We Sleep",
+    "type": "book",
+    "category": "Health",
+    "tags": [
+      "sleep",
+      "science"
+    ],
+    "summary": "An accessible introduction to sleep research and its relationship with health and daily functioning.",
+    "keyTakeaway": "Treat sleep as time worth protecting, not spare time to spend.",
+    "actionSteps": [
+      "Note your usual bedtime and wake time for a week.",
+      "Identify one recurring obstacle to getting enough sleep.",
+      "Change one evening cue and observe whether it helps."
+    ],
+    "timeMinutes": 10,
+    "difficulty": "Easy",
+    "sourceName": "Open Library",
+    "sourceUrl": "https://openlibrary.org/search?title=Why+We+Sleep&author=Matthew+Walker"
+  },
+  {
+    "id": "active-listening",
+    "title": "Listen before solving",
+    "type": "skill",
+    "category": "Communication",
+    "tags": [
+      "listening",
+      "conversation"
+    ],
+    "summary": "Active listening involves attending to a speaker and checking your understanding rather than preparing your response while they talk.",
+    "keyTakeaway": "Reflect the other person’s point before offering advice.",
+    "actionSteps": [
+      "Ask an open question and let the person finish.",
+      "Summarize what you heard in your own words.",
+      "Ask whether your summary is accurate before responding."
+    ],
+    "timeMinutes": 10,
+    "difficulty": "Easy",
+    "sourceName": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Active_listening"
+  },
+  {
+    "id": "nonviolent-communication",
+    "title": "Separate observation from judgment",
+    "type": "action",
+    "category": "Communication",
+    "tags": [
+      "feedback",
+      "conflict"
+    ],
+    "summary": "Nonviolent communication distinguishes observations, feelings, needs, and requests to make difficult conversations clearer.",
+    "keyTakeaway": "A specific request is easier to respond to than a general accusation.",
+    "actionSteps": [
+      "Describe one observable event without labeling the person.",
+      "Name its impact or your concern.",
+      "Make a specific, achievable request and invite a response."
+    ],
+    "timeMinutes": 10,
+    "difficulty": "Easy",
+    "sourceName": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Nonviolent_Communication"
+  },
+  {
+    "id": "crucial-conversations",
+    "title": "Crucial Conversations",
+    "type": "book",
+    "category": "Communication",
+    "tags": [
+      "dialogue",
+      "conflict"
+    ],
+    "summary": "A practical guide to talking when stakes are high, opinions differ, and emotions are strong.",
+    "keyTakeaway": "Create enough safety for both people to contribute.",
+    "actionSteps": [
+      "Write the outcome you want for both sides.",
+      "State the facts you observed before your interpretation.",
+      "Ask for the other person’s perspective and listen."
+    ],
+    "timeMinutes": 15,
+    "difficulty": "Medium",
+    "sourceName": "Open Library",
+    "sourceUrl": "https://openlibrary.org/search?title=Crucial+Conversations&author=Kerry+Patterson"
+  }
+]
