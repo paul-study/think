@@ -1,0 +1,2128 @@
+[
+  {
+    "id": "retrieval-practice",
+    "title": "Practice recalling, not just rereading",
+    "type": "skill",
+    "category": "Learning",
+    "tags": [
+      "memory",
+      "study"
+    ],
+    "summary": "Retrieval practice strengthens learning by asking you to bring information to mind rather than merely recognize it on a page.",
+    "keyTakeaway": "A short self-test exposes gaps that another reread can hide.",
+    "actionSteps": [
+      "Close your notes and write three things you remember.",
+      "Check your answers against the source and correct errors.",
+      "Revisit the missed points tomorrow."
+    ],
+    "timeMinutes": 10,
+    "difficulty": "Easy",
+    "sourceName": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Testing_effect"
+  },
+  {
+    "id": "spaced-repetition",
+    "title": "Space your review sessions",
+    "type": "action",
+    "category": "Learning",
+    "tags": [
+      "memory",
+      "review"
+    ],
+    "summary": "Spaced repetition distributes reviews over time instead of concentrating them in a single session.",
+    "keyTakeaway": "Review just as recall starts to require effort.",
+    "actionSteps": [
+      "Choose five facts or concepts to learn.",
+      "Test yourself today, then schedule another review in a few days.",
+      "Increase the interval for material you can recall reliably."
+    ],
+    "timeMinutes": 10,
+    "difficulty": "Easy",
+    "sourceName": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Spaced_repetition"
+  },
+  {
+    "id": "make-it-stick",
+    "title": "Make It Stick",
+    "type": "book",
+    "category": "Learning",
+    "tags": [
+      "study",
+      "memory"
+    ],
+    "summary": "A guide to learning strategies including retrieval, spacing, and mixing different kinds of practice.",
+    "keyTakeaway": "Effective study often feels harder than passive review.",
+    "actionSteps": [
+      "Turn one section of your notes into questions.",
+      "Answer without looking and check the results.",
+      "Mix those questions with an older topic next time."
+    ],
+    "timeMinutes": 15,
+    "difficulty": "Easy",
+    "sourceName": "Open Library",
+    "sourceUrl": "https://openlibrary.org/search?title=Make+It+Stick&author=Peter+C.+Brown"
+  },
+  {
+    "id": "implementation-intentions",
+    "title": "Make an if-then plan",
+    "type": "action",
+    "category": "Productivity",
+    "tags": [
+      "planning",
+      "habits"
+    ],
+    "summary": "An implementation intention connects a specific situation with a specific intended action.",
+    "keyTakeaway": "Decide when and where to act before the moment arrives.",
+    "actionSteps": [
+      "Pick one task you have been putting off.",
+      "Write: “If it is [time or situation], then I will [small action].”",
+      "Put the cue somewhere you will notice it."
+    ],
+    "timeMinutes": 5,
+    "difficulty": "Easy",
+    "sourceName": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Implementation_intention"
+  },
+  {
+    "id": "timeboxing",
+    "title": "Give a task a time box",
+    "type": "skill",
+    "category": "Productivity",
+    "tags": [
+      "focus",
+      "planning"
+    ],
+    "summary": "Timeboxing assigns a fixed period to an activity, making the cost of the task visible and creating a stopping point.",
+    "keyTakeaway": "A bounded work session can make starting easier.",
+    "actionSteps": [
+      "Choose one concrete outcome for the session.",
+      "Set a timer for 25 minutes and remove one distraction.",
+      "Stop when time is up and decide the next step."
+    ],
+    "timeMinutes": 30,
+    "difficulty": "Easy",
+    "sourceName": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Timeboxing"
+  },
+  {
+    "id": "deep-work",
+    "title": "Deep Work",
+    "type": "book",
+    "category": "Productivity",
+    "tags": [
+      "focus",
+      "attention"
+    ],
+    "summary": "A book about protecting uninterrupted time for cognitively demanding work.",
+    "keyTakeaway": "Protect focus deliberately instead of waiting for an empty calendar.",
+    "actionSteps": [
+      "Choose one demanding task.",
+      "Schedule an uninterrupted block and silence nonessential alerts.",
+      "Record what you completed before switching tasks."
+    ],
+    "timeMinutes": 30,
+    "difficulty": "Easy",
+    "sourceName": "Open Library",
+    "sourceUrl": "https://openlibrary.org/search?title=Deep+Work&author=Cal+Newport"
+  },
+  {
+    "id": "sleep-hygiene",
+    "title": "Build a consistent sleep routine",
+    "type": "action",
+    "category": "Health",
+    "tags": [
+      "sleep",
+      "routine"
+    ],
+    "summary": "Sleep hygiene describes everyday habits and environmental conditions that support sleep.",
+    "keyTakeaway": "Consistency and a comfortable sleep environment are useful starting points.",
+    "actionSteps": [
+      "Choose a realistic wake time you can keep most days.",
+      "Dim lights and put away stimulating work before bed.",
+      "Make the sleeping space cool, dark, and quiet where possible."
+    ],
+    "timeMinutes": 10,
+    "difficulty": "Easy",
+    "sourceName": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sleep_hygiene"
+  },
+  {
+    "id": "physical-activity",
+    "title": "Add movement to your day",
+    "type": "skill",
+    "category": "Health",
+    "tags": [
+      "movement",
+      "wellbeing"
+    ],
+    "summary": "Physical activity includes many forms of movement, from walking and household tasks to structured exercise.",
+    "keyTakeaway": "A small, repeatable movement break is a practical place to begin.",
+    "actionSteps": [
+      "Choose a movement you can do safely.",
+      "Add a ten-minute walk or equivalent activity to your calendar.",
+      "Notice how it feels and adjust the duration to your ability."
+    ],
+    "timeMinutes": 10,
+    "difficulty": "Easy",
+    "sourceName": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Physical_activity"
+  },
+  {
+    "id": "why-we-sleep",
+    "title": "Why We Sleep",
+    "type": "book",
+    "category": "Health",
+    "tags": [
+      "sleep",
+      "science"
+    ],
+    "summary": "An accessible introduction to sleep research and its relationship with health and daily functioning.",
+    "keyTakeaway": "Treat sleep as time worth protecting, not spare time to spend.",
+    "actionSteps": [
+      "Note your usual bedtime and wake time for a week.",
+      "Identify one recurring obstacle to getting enough sleep.",
+      "Change one evening cue and observe whether it helps."
+    ],
+    "timeMinutes": 10,
+    "difficulty": "Easy",
+    "sourceName": "Open Library",
+    "sourceUrl": "https://openlibrary.org/search?title=Why+We+Sleep&author=Matthew+Walker"
+  },
+  {
+    "id": "active-listening",
+    "title": "Listen before solving",
+    "type": "skill",
+    "category": "Communication",
+    "tags": [
+      "listening",
+      "conversation"
+    ],
+    "summary": "Active listening involves attending to a speaker and checking your understanding rather than preparing your response while they talk.",
+    "keyTakeaway": "Reflect the other person’s point before offering advice.",
+    "actionSteps": [
+      "Ask an open question and let the person finish.",
+      "Summarize what you heard in your own words.",
+      "Ask whether your summary is accurate before responding."
+    ],
+    "timeMinutes": 10,
+    "difficulty": "Easy",
+    "sourceName": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Active_listening"
+  },
+  {
+    "id": "nonviolent-communication",
+    "title": "Separate observation from judgment",
+    "type": "action",
+    "category": "Communication",
+    "tags": [
+      "feedback",
+      "conflict"
+    ],
+    "summary": "Nonviolent communication distinguishes observations, feelings, needs, and requests to make difficult conversations clearer.",
+    "keyTakeaway": "A specific request is easier to respond to than a general accusation.",
+    "actionSteps": [
+      "Describe one observable event without labeling the person.",
+      "Name its impact or your concern.",
+      "Make a specific, achievable request and invite a response."
+    ],
+    "timeMinutes": 10,
+    "difficulty": "Easy",
+    "sourceName": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Nonviolent_Communication"
+  },
+  {
+    "id": "crucial-conversations",
+    "title": "Crucial Conversations",
+    "type": "book",
+    "category": "Communication",
+    "tags": [
+      "dialogue",
+      "conflict"
+    ],
+    "summary": "A practical guide to talking when stakes are high, opinions differ, and emotions are strong.",
+    "keyTakeaway": "Create enough safety for both people to contribute.",
+    "actionSteps": [
+      "Write the outcome you want for both sides.",
+      "State the facts you observed before your interpretation.",
+      "Ask for the other person’s perspective and listen."
+    ],
+    "timeMinutes": 15,
+    "difficulty": "Medium",
+    "sourceName": "Open Library",
+    "sourceUrl": "https://openlibrary.org/search?title=Crucial+Conversations&author=Kerry+Patterson"
+  },
+  {
+    "id": "cognitive-bias",
+    "title": "Check for cognitive bias",
+    "type": "skill",
+    "category": "Decision Making",
+    "tags": [
+      "bias",
+      "judgment"
+    ],
+    "summary": "Cognitive biases are systematic tendencies that can influence how people interpret information and make judgments.",
+    "keyTakeaway": "Consider how your first interpretation might be wrong.",
+    "actionSteps": [
+      "Write your initial conclusion and the evidence behind it.",
+      "List one alternative explanation.",
+      "Identify information that would distinguish the two explanations."
+    ],
+    "timeMinutes": 10,
+    "difficulty": "Easy",
+    "sourceName": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cognitive_bias"
+  },
+  {
+    "id": "opportunity-cost",
+    "title": "Name the opportunity cost",
+    "type": "action",
+    "category": "Decision Making",
+    "tags": [
+      "tradeoffs",
+      "economics"
+    ],
+    "summary": "Opportunity cost is the value of the next-best alternative given up when a choice is made.",
+    "keyTakeaway": "Compare a choice with the best realistic alternative, not with doing everything.",
+    "actionSteps": [
+      "List the option you favor and its strongest alternative.",
+      "Write what you would give up by choosing each.",
+      "Choose based on the tradeoff that matters most now."
+    ],
+    "timeMinutes": 10,
+    "difficulty": "Easy",
+    "sourceName": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Opportunity_cost"
+  },
+  {
+    "id": "thinking-fast-and-slow",
+    "title": "Thinking, Fast and Slow",
+    "type": "book",
+    "category": "Decision Making",
+    "tags": [
+      "judgment",
+      "bias"
+    ],
+    "summary": "An exploration of intuitive and deliberate thinking and the biases that can affect judgment.",
+    "keyTakeaway": "Slow down for decisions that are consequential or hard to reverse.",
+    "actionSteps": [
+      "Identify a decision with meaningful consequences.",
+      "Write your initial answer, then look for disconfirming evidence.",
+      "Ask someone with a different perspective to review your reasoning."
+    ],
+    "timeMinutes": 15,
+    "difficulty": "Medium",
+    "sourceName": "Open Library",
+    "sourceUrl": "https://openlibrary.org/search?title=Thinking%2C+Fast+and+Slow&author=Daniel+Kahneman"
+  },
+  {
+    "id": "emergency-fund",
+    "title": "Start an emergency fund",
+    "type": "action",
+    "category": "Personal Finance",
+    "tags": [
+      "saving",
+      "resilience"
+    ],
+    "summary": "An emergency fund is money set aside for unexpected expenses or interruptions to income.",
+    "keyTakeaway": "A small accessible buffer can reduce the need for expensive borrowing.",
+    "actionSteps": [
+      "Estimate one likely unexpected expense.",
+      "Choose a separate, accessible place to save.",
+      "Set a manageable recurring transfer and review it monthly."
+    ],
+    "timeMinutes": 15,
+    "difficulty": "Easy",
+    "sourceName": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Emergency_fund"
+  },
+  {
+    "id": "compound-interest",
+    "title": "Understand compound interest",
+    "type": "skill",
+    "category": "Personal Finance",
+    "tags": [
+      "interest",
+      "saving"
+    ],
+    "summary": "Compound interest is calculated on accumulated interest as well as the original principal; it can work for savings or against borrowers.",
+    "keyTakeaway": "Rate, time, fees, and debt costs all matter.",
+    "actionSteps": [
+      "Write down the rate and compounding period for one account or debt.",
+      "Estimate how the balance changes over a year.",
+      "Compare fees and alternatives before making a financial decision."
+    ],
+    "timeMinutes": 15,
+    "difficulty": "Easy",
+    "sourceName": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Compound_interest"
+  },
+  {
+    "id": "psychology-of-money",
+    "title": "The Psychology of Money",
+    "type": "book",
+    "category": "Personal Finance",
+    "tags": [
+      "behavior",
+      "saving"
+    ],
+    "summary": "A collection of essays about how behavior, uncertainty, and personal circumstances shape financial choices.",
+    "keyTakeaway": "A plan you can stick with matters as well as a calculation.",
+    "actionSteps": [
+      "Write one financial goal and why it matters.",
+      "Choose a small saving or debt-repayment habit that fits your budget.",
+      "Set a date to review the plan and adapt it."
+    ],
+    "timeMinutes": 15,
+    "difficulty": "Easy",
+    "sourceName": "Open Library",
+    "sourceUrl": "https://openlibrary.org/search?title=The+Psychology+of+Money&author=Morgan+Housel"
+  },
+  {
+    "id": "mindfulness",
+    "title": "Practice a mindful pause",
+    "type": "skill",
+    "category": "Mindfulness",
+    "tags": [
+      "awareness",
+      "stress"
+    ],
+    "summary": "Mindfulness practices involve paying attention to present experience with an open, nonjudgmental attitude.",
+    "keyTakeaway": "Noticing a thought does not require acting on it.",
+    "actionSteps": [
+      "Sit comfortably and notice your breathing for one minute.",
+      "When attention wanders, gently bring it back.",
+      "Name one sensation or feeling without judging it."
+    ],
+    "timeMinutes": 5,
+    "difficulty": "Easy",
+    "sourceName": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mindfulness"
+  },
+  {
+    "id": "breathing-exercise",
+    "title": "Slow your breathing",
+    "type": "action",
+    "category": "Mindfulness",
+    "tags": [
+      "breathing",
+      "calm"
+    ],
+    "summary": "Breathing exercises deliberately adjust the rhythm of breathing and are used in many relaxation practices.",
+    "keyTakeaway": "A comfortable, slower rhythm can be a useful pause.",
+    "actionSteps": [
+      "Sit comfortably and relax your shoulders.",
+      "Breathe gently at a comfortable pace for one minute.",
+      "Stop if you feel dizzy or uncomfortable and return to normal breathing."
+    ],
+    "timeMinutes": 5,
+    "difficulty": "Easy",
+    "sourceName": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Breathing_exercise"
+  },
+  {
+    "id": "wherever-you-go",
+    "title": "Wherever You Go, There You Are",
+    "type": "book",
+    "category": "Mindfulness",
+    "tags": [
+      "attention",
+      "meditation"
+    ],
+    "summary": "A collection of reflections and practices introducing mindfulness in everyday life.",
+    "keyTakeaway": "Ordinary moments can be opportunities to notice your experience.",
+    "actionSteps": [
+      "Choose a routine activity such as drinking tea.",
+      "Pay attention to its sensations for one minute.",
+      "Notice distraction and return attention gently."
+    ],
+    "timeMinutes": 5,
+    "difficulty": "Easy",
+    "sourceName": "Open Library",
+    "sourceUrl": "https://openlibrary.org/search?title=Wherever+You+Go%2C+There+You+Are&author=Jon+Kabat-Zinn"
+  },
+  {
+    "id": "brainstorming",
+    "title": "Separate idea generation from selection",
+    "type": "action",
+    "category": "Creativity",
+    "tags": [
+      "ideas",
+      "brainstorming"
+    ],
+    "summary": "Brainstorming is a group or individual technique for generating ideas before evaluating them.",
+    "keyTakeaway": "Generate several options before committing to the first one.",
+    "actionSteps": [
+      "State the problem in one sentence.",
+      "List ten possible approaches without editing them.",
+      "Choose two to test against your constraints."
+    ],
+    "timeMinutes": 15,
+    "difficulty": "Easy",
+    "sourceName": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Brainstorming"
+  },
+  {
+    "id": "scamper",
+    "title": "Change an existing idea with SCAMPER",
+    "type": "skill",
+    "category": "Creativity",
+    "tags": [
+      "ideas",
+      "innovation"
+    ],
+    "summary": "SCAMPER uses prompts such as substitute, combine, adapt, modify, put to another use, eliminate, and reverse to explore alternatives.",
+    "keyTakeaway": "A concrete prompt makes a blank page less intimidating.",
+    "actionSteps": [
+      "Choose an existing product, process, or idea.",
+      "Ask what you could substitute, combine, or eliminate.",
+      "Sketch one promising variation and get feedback."
+    ],
+    "timeMinutes": 15,
+    "difficulty": "Easy",
+    "sourceName": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/SCAMPER"
+  },
+  {
+    "id": "creative-confidence",
+    "title": "Creative Confidence",
+    "type": "book",
+    "category": "Creativity",
+    "tags": [
+      "experimentation",
+      "design"
+    ],
+    "summary": "A guide to building creative confidence through experimentation, observation, and making ideas tangible.",
+    "keyTakeaway": "A small prototype can teach more than a long internal debate.",
+    "actionSteps": [
+      "Pick a problem faced by a real person.",
+      "Make a rough sketch or mock-up of one solution.",
+      "Show it to that person and ask what does not work."
+    ],
+    "timeMinutes": 30,
+    "difficulty": "Easy",
+    "sourceName": "Open Library",
+    "sourceUrl": "https://openlibrary.org/search?title=Creative+Confidence&author=Tom+Kelley"
+  },
+  {
+    "id": "systems-thinking",
+    "title": "Map a reinforcing loop",
+    "type": "action",
+    "category": "Systems Thinking",
+    "tags": [
+      "feedback",
+      "complexity"
+    ],
+    "summary": "Systems thinking looks at relationships and feedback over time rather than treating events as isolated.",
+    "keyTakeaway": "A change can feed back into the conditions that caused it.",
+    "actionSteps": [
+      "Choose a recurring problem.",
+      "Draw arrows between two or three factors that influence each other.",
+      "Look for a point where a small intervention could change the loop."
+    ],
+    "timeMinutes": 15,
+    "difficulty": "Medium",
+    "sourceName": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Systems_thinking"
+  },
+  {
+    "id": "feedback-loop",
+    "title": "Distinguish reinforcing and balancing feedback",
+    "type": "skill",
+    "category": "Systems Thinking",
+    "tags": [
+      "feedback",
+      "models"
+    ],
+    "summary": "Feedback occurs when a system’s outputs influence its future behavior; loops can amplify change or counteract it.",
+    "keyTakeaway": "Ask whether a loop accelerates a trend or pushes toward a limit.",
+    "actionSteps": [
+      "Describe a trend you have observed.",
+      "Trace one consequence back to its effect on the original trend.",
+      "Label the loop reinforcing or balancing and check your assumptions."
+    ],
+    "timeMinutes": 15,
+    "difficulty": "Medium",
+    "sourceName": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Feedback"
+  },
+  {
+    "id": "thinking-in-systems",
+    "title": "Thinking in Systems",
+    "type": "book",
+    "category": "Systems Thinking",
+    "tags": [
+      "models",
+      "feedback"
+    ],
+    "summary": "An introduction to stocks, flows, feedback loops, and the behavior of complex systems.",
+    "keyTakeaway": "Look for the structure producing a recurring pattern.",
+    "actionSteps": [
+      "Choose a system you interact with regularly.",
+      "List one stock, one inflow, and one outflow.",
+      "Consider a delay that might make the effects of change hard to see."
+    ],
+    "timeMinutes": 30,
+    "difficulty": "Medium",
+    "sourceName": "Open Library",
+    "sourceUrl": "https://openlibrary.org/search?title=Thinking+in+Systems&author=Donella+H.+Meadows"
+  },
+  {
+    "id": "habit-formation",
+    "title": "Attach a habit to an existing cue",
+    "type": "action",
+    "category": "Habits",
+    "tags": [
+      "routine",
+      "behavior"
+    ],
+    "summary": "Habit formation is the process through which a behavior becomes more automatic through repetition in a stable context.",
+    "keyTakeaway": "Make the first repetition small and tie it to a reliable cue.",
+    "actionSteps": [
+      "Choose a behavior that takes less than two minutes.",
+      "Attach it to a routine you already do.",
+      "Track each repetition for one week and adjust the cue if needed."
+    ],
+    "timeMinutes": 5,
+    "difficulty": "Easy",
+    "sourceName": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Habit"
+  },
+  {
+    "id": "goal-setting",
+    "title": "Make a goal specific",
+    "type": "skill",
+    "category": "Habits",
+    "tags": [
+      "goals",
+      "planning"
+    ],
+    "summary": "Goal-setting research studies how goals influence behavior and performance, including the role of specificity and feedback.",
+    "keyTakeaway": "Define what progress will look like and when you will review it.",
+    "actionSteps": [
+      "Rewrite a broad goal as an observable result.",
+      "Choose one action you can take this week.",
+      "Schedule a brief review and adjust the next action."
+    ],
+    "timeMinutes": 10,
+    "difficulty": "Easy",
+    "sourceName": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Goal_setting"
+  },
+  {
+    "id": "atomic-habits",
+    "title": "Atomic Habits",
+    "type": "book",
+    "category": "Habits",
+    "tags": [
+      "behavior",
+      "routine"
+    ],
+    "summary": "A practical book on making small behavioral changes and shaping the environment around them.",
+    "keyTakeaway": "Make a desired action easy to start and easy to repeat.",
+    "actionSteps": [
+      "Choose one small habit.",
+      "Place a useful cue where you will encounter it.",
+      "Remove one obstacle and record your attempts for a week."
+    ],
+    "timeMinutes": 10,
+    "difficulty": "Easy",
+    "sourceName": "Open Library",
+    "sourceUrl": "https://openlibrary.org/search?title=Atomic+Habits&author=James+Clear"
+  },
+  {
+    "id": "conflict-resolution",
+    "title": "Find the underlying interest",
+    "type": "skill",
+    "category": "Relationships",
+    "tags": [
+      "conflict",
+      "empathy"
+    ],
+    "summary": "Conflict resolution seeks ways to address disagreements while considering the interests and needs of those involved.",
+    "keyTakeaway": "The position someone states may not reveal the concern behind it.",
+    "actionSteps": [
+      "Describe the disagreement without assigning blame.",
+      "Ask what matters most to the other person and why.",
+      "Look for an option that addresses a concern on each side."
+    ],
+    "timeMinutes": 15,
+    "difficulty": "Easy",
+    "sourceName": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Conflict_resolution"
+  },
+  {
+    "id": "social-support",
+    "title": "Ask for specific support",
+    "type": "action",
+    "category": "Relationships",
+    "tags": [
+      "connection",
+      "support"
+    ],
+    "summary": "Social support can take emotional, informational, or practical forms and is shaped by the relationship and situation.",
+    "keyTakeaway": "A concrete request helps others understand how to help.",
+    "actionSteps": [
+      "Identify whether you need listening, advice, or practical help.",
+      "Ask a trusted person for one specific form of support.",
+      "Thank them and discuss what would be useful next."
+    ],
+    "timeMinutes": 10,
+    "difficulty": "Easy",
+    "sourceName": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Social_support"
+  },
+  {
+    "id": "how-to-win-friends",
+    "title": "How to Win Friends and Influence People",
+    "type": "book",
+    "category": "Relationships",
+    "tags": [
+      "connection",
+      "conversation"
+    ],
+    "summary": "A classic collection of principles for interacting with others, including genuine interest and attentive listening.",
+    "keyTakeaway": "Curiosity about another person makes conversation more reciprocal.",
+    "actionSteps": [
+      "Ask someone a sincere question about their experience.",
+      "Listen without immediately redirecting the conversation to yourself.",
+      "Follow up on one detail they shared."
+    ],
+    "timeMinutes": 10,
+    "difficulty": "Easy",
+    "sourceName": "Open Library",
+    "sourceUrl": "https://openlibrary.org/search?title=How+to+Win+Friends+and+Influence+People&author=Dale+Carnegie"
+  },
+  {
+    "id": "scientific-method",
+    "title": "Test one assumption",
+    "type": "skill",
+    "category": "Science & Critical Thinking",
+    "tags": [
+      "experiments",
+      "evidence"
+    ],
+    "summary": "The scientific method uses observation, testable explanations, and evidence to investigate questions.",
+    "keyTakeaway": "A useful test can produce a result that challenges your hypothesis.",
+    "actionSteps": [
+      "State one specific, testable prediction.",
+      "Choose an observation that could show it is wrong.",
+      "Record the result and revise your explanation if needed."
+    ],
+    "timeMinutes": 15,
+    "difficulty": "Easy",
+    "sourceName": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Scientific_method"
+  },
+  {
+    "id": "correlation-causation",
+    "title": "Question cause and correlation",
+    "type": "action",
+    "category": "Science & Critical Thinking",
+    "tags": [
+      "evidence",
+      "statistics"
+    ],
+    "summary": "A correlation describes an association; it does not by itself establish that one variable caused the other.",
+    "keyTakeaway": "Look for alternative explanations before claiming a cause.",
+    "actionSteps": [
+      "Identify the two associated variables.",
+      "List a possible confounding factor or reverse direction.",
+      "Ask what additional evidence would help distinguish explanations."
+    ],
+    "timeMinutes": 10,
+    "difficulty": "Easy",
+    "sourceName": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Correlation_does_not_imply_causation"
+  },
+  {
+    "id": "the-scout-mindset",
+    "title": "The Scout Mindset",
+    "type": "book",
+    "category": "Science & Critical Thinking",
+    "tags": [
+      "reasoning",
+      "beliefs"
+    ],
+    "summary": "A book about examining beliefs accurately rather than defending them as part of an identity.",
+    "keyTakeaway": "Treat changing your mind as an update, not a defeat.",
+    "actionSteps": [
+      "Choose a belief you hold with moderate confidence.",
+      "Write what evidence would change your mind.",
+      "Seek one credible source that might challenge it."
+    ],
+    "timeMinutes": 15,
+    "difficulty": "Medium",
+    "sourceName": "Open Library",
+    "sourceUrl": "https://openlibrary.org/search?title=The+Scout+Mindset&author=Julia+Galef"
+  },
+  {
+    "id": "passage-epictetus-control",
+    "title": "What is in our power",
+    "category": "Philosophy",
+    "summary": "Epictetus begins his manual by distinguishing our own actions from things outside our power.",
+    "keyTakeaway": "Consider which part of a situation is yours to choose.",
+    "passage": {
+      "bookId": "enchiridion-long",
+      "bookTitle": "The Enchiridion",
+      "author": "Epictetus",
+      "translator": "George Long",
+      "rights": "Public-domain translation; check local rights for this edition.",
+      "location": "Section I",
+      "text": "Of things some are in our power, and others are not."
+    },
+    "sourceUrl": "https://standardebooks.org/ebooks/epictetus/short-works/george-long/text/the-enchiridion#the-enchiridion-1",
+    "type": "book",
+    "tags": [
+      "The Enchiridion",
+      "Epictetus",
+      "Passage"
+    ],
+    "actionSteps": [],
+    "timeMinutes": 2,
+    "difficulty": "Easy",
+    "sourceName": "The Enchiridion"
+  },
+  {
+    "id": "passage-epictetus-opinions",
+    "title": "Events and opinions",
+    "category": "Philosophy",
+    "summary": "Epictetus invites readers to examine the judgments they bring to events.",
+    "keyTakeaway": "A reaction can be worth examining, while external circumstances still matter.",
+    "passage": {
+      "bookId": "enchiridion-long",
+      "bookTitle": "The Enchiridion",
+      "author": "Epictetus",
+      "translator": "George Long",
+      "rights": "Public-domain translation; check local rights for this edition.",
+      "location": "Section V",
+      "text": "Men are disturbed not by the things which happen, but by the opinions about the things"
+    },
+    "sourceUrl": "https://standardebooks.org/ebooks/epictetus/short-works/george-long/text/the-enchiridion#the-enchiridion-5",
+    "type": "book",
+    "tags": [
+      "The Enchiridion",
+      "Epictetus",
+      "Passage"
+    ],
+    "actionSteps": [],
+    "timeMinutes": 2,
+    "difficulty": "Easy",
+    "sourceName": "The Enchiridion"
+  },
+  {
+    "id": "passage-walden-experiment",
+    "title": "An experiment in living",
+    "category": "Simple Living",
+    "summary": "Thoreau introduces his experiment in living near Walden Pond.",
+    "keyTakeaway": "A deliberate change of setting can offer a new perspective on daily life.",
+    "passage": {
+      "bookId": "walden-thoreau",
+      "bookTitle": "Walden",
+      "author": "Henry David Thoreau",
+      "rights": "Public-domain work; check local rights for this edition.",
+      "location": "Economy",
+      "text": "I lived there two years and two months. At present I am a sojourner in civilized life again."
+    },
+    "sourceUrl": "https://www.gutenberg.org/files/205/205-h/205-h.htm#chap02",
+    "type": "book",
+    "tags": [
+      "Walden",
+      "Henry David Thoreau",
+      "Passage"
+    ],
+    "actionSteps": [],
+    "timeMinutes": 2,
+    "difficulty": "Easy",
+    "sourceName": "Walden"
+  },
+  {
+    "id": "passage-walden-borrowing",
+    "title": "Beginning with help",
+    "category": "Simple Living",
+    "summary": "While building his house, Thoreau reflects on borrowing a tool.",
+    "keyTakeaway": "Starting something can involve relying on other people.",
+    "passage": {
+      "bookId": "walden-thoreau",
+      "bookTitle": "Walden",
+      "author": "Henry David Thoreau",
+      "rights": "Public-domain work; check local rights for this edition.",
+      "location": "Economy",
+      "text": "It is difficult to begin without borrowing, but perhaps it is the most generous course thus to permit your fellow-men to have an interest in your enterprise."
+    },
+    "sourceUrl": "https://www.gutenberg.org/files/205/205-h/205-h.htm#chap02",
+    "type": "book",
+    "tags": [
+      "Walden",
+      "Henry David Thoreau",
+      "Passage"
+    ],
+    "actionSteps": [],
+    "timeMinutes": 2,
+    "difficulty": "Easy",
+    "sourceName": "Walden"
+  },
+  {
+    "id": "passage-allen-purpose",
+    "title": "Thought and purpose",
+    "category": "Personal Growth",
+    "summary": "Allen links sustained attention to a chosen purpose.",
+    "keyTakeaway": "A clear purpose can help direct attention.",
+    "passage": {
+      "bookId": "as-a-man-thinketh-allen",
+      "bookTitle": "As a Man Thinketh",
+      "author": "James Allen",
+      "rights": "Public-domain work; check local rights for this edition.",
+      "location": "Thought and Purpose",
+      "text": "A man should conceive of a legitimate purpose in his heart, and set out to accomplish it. He should make this purpose the centralizing point of his thoughts."
+    },
+    "sourceUrl": "https://www.gutenberg.org/files/4507/4507-h/4507-h.htm",
+    "type": "book",
+    "tags": [
+      "As a Man Thinketh",
+      "James Allen",
+      "Passage"
+    ],
+    "actionSteps": [],
+    "timeMinutes": 2,
+    "difficulty": "Easy",
+    "sourceName": "As a Man Thinketh"
+  },
+  {
+    "id": "passage-allen-character",
+    "title": "Thought and character",
+    "category": "Personal Growth",
+    "summary": "Allen argues that thoughts shape character, a philosophical claim rather than an established rule.",
+    "keyTakeaway": "Reflect on recurring thoughts without assuming they alone determine circumstances.",
+    "passage": {
+      "bookId": "as-a-man-thinketh-allen",
+      "bookTitle": "As a Man Thinketh",
+      "author": "James Allen",
+      "rights": "Public-domain work; check local rights for this edition.",
+      "location": "Thought and Character",
+      "text": "A man is literally what he thinks, his character being the complete sum of all his thoughts."
+    },
+    "sourceUrl": "https://www.gutenberg.org/files/4507/4507-h/4507-h.htm",
+    "type": "book",
+    "tags": [
+      "As a Man Thinketh",
+      "James Allen",
+      "Passage"
+    ],
+    "actionSteps": [],
+    "timeMinutes": 2,
+    "difficulty": "Easy",
+    "sourceName": "As a Man Thinketh"
+  },
+  {
+    "id": "reading-sun-tzu-the-art-of-war-lionel-giles",
+    "title": "The Art of War",
+    "type": "book",
+    "category": "Strategy & Philosophy",
+    "tags": [
+      "The Art of War",
+      "Sun Tzu",
+      "Lionel Giles"
+    ],
+    "summary": "Full text available at the source. Check rights in your location.",
+    "keyTakeaway": "Read the complete work at the source.",
+    "actionSteps": [],
+    "timeMinutes": 2,
+    "difficulty": "Easy",
+    "sourceName": "Standard Ebooks",
+    "sourceUrl": "https://standardebooks.org/ebooks/sun-tzu/the-art-of-war/lionel-giles/text",
+    "bookListing": {
+      "bookId": "reading-sun-tzu-the-art-of-war-lionel-giles",
+      "bookTitle": "The Art of War",
+      "author": "Sun Tzu",
+      "translator": "Lionel Giles",
+      "availability": "Full text available at the source. Check rights in your location."
+    }
+  },
+  {
+    "id": "reading-marcus-aurelius-meditations-george-long",
+    "title": "Meditations",
+    "type": "book",
+    "category": "Strategy & Philosophy",
+    "tags": [
+      "Meditations",
+      "Marcus Aurelius",
+      "George Long"
+    ],
+    "summary": "Full text available at the source. Check rights in your location.",
+    "keyTakeaway": "Read the complete work at the source.",
+    "actionSteps": [],
+    "timeMinutes": 2,
+    "difficulty": "Easy",
+    "sourceName": "Standard Ebooks",
+    "sourceUrl": "https://standardebooks.org/ebooks/marcus-aurelius/meditations/george-long/text",
+    "bookListing": {
+      "bookId": "reading-marcus-aurelius-meditations-george-long",
+      "bookTitle": "Meditations",
+      "author": "Marcus Aurelius",
+      "translator": "George Long",
+      "availability": "Full text available at the source. Check rights in your location."
+    }
+  },
+  {
+    "id": "reading-niccolo-machiavelli-the-prince-w-k-marriott",
+    "title": "The Prince",
+    "type": "book",
+    "category": "Strategy & Philosophy",
+    "tags": [
+      "The Prince",
+      "Niccolò Machiavelli",
+      "W. K. Marriott"
+    ],
+    "summary": "Full text available at the source. Check rights in your location.",
+    "keyTakeaway": "Read the complete work at the source.",
+    "actionSteps": [],
+    "timeMinutes": 2,
+    "difficulty": "Easy",
+    "sourceName": "Standard Ebooks",
+    "sourceUrl": "https://standardebooks.org/ebooks/niccolo-machiavelli/the-prince/w-k-marriott/text",
+    "bookListing": {
+      "bookId": "reading-niccolo-machiavelli-the-prince-w-k-marriott",
+      "bookTitle": "The Prince",
+      "author": "Niccolò Machiavelli",
+      "translator": "W. K. Marriott",
+      "availability": "Full text available at the source. Check rights in your location."
+    }
+  },
+  {
+    "id": "reading-niccolo-machiavelli-discourses-on-livy-ninian-hill-thomson",
+    "title": "Discourses on Livy",
+    "type": "book",
+    "category": "Strategy & Philosophy",
+    "tags": [
+      "Discourses on Livy",
+      "Niccolò Machiavelli",
+      "Ninian Hill Thomson"
+    ],
+    "summary": "Full text available at the source. Check rights in your location.",
+    "keyTakeaway": "Read the complete work at the source.",
+    "actionSteps": [],
+    "timeMinutes": 2,
+    "difficulty": "Easy",
+    "sourceName": "Standard Ebooks",
+    "sourceUrl": "https://standardebooks.org/ebooks/niccolo-machiavelli/discourses-on-livy/ninian-hill-thomson/text",
+    "bookListing": {
+      "bookId": "reading-niccolo-machiavelli-discourses-on-livy-ninian-hill-thomson",
+      "bookTitle": "Discourses on Livy",
+      "author": "Niccolò Machiavelli",
+      "translator": "Ninian Hill Thomson",
+      "availability": "Full text available at the source. Check rights in your location."
+    }
+  },
+  {
+    "id": "reading-seneca-moral-letters-to-lucilius-richard-m-gummere",
+    "title": "Moral Letters to Lucilius",
+    "type": "book",
+    "category": "Strategy & Philosophy",
+    "tags": [
+      "Moral Letters to Lucilius",
+      "Seneca",
+      "Richard M. Gummere"
+    ],
+    "summary": "Full text available at the source. Check rights in your location.",
+    "keyTakeaway": "Read the complete work at the source.",
+    "actionSteps": [],
+    "timeMinutes": 2,
+    "difficulty": "Easy",
+    "sourceName": "Standard Ebooks",
+    "sourceUrl": "https://standardebooks.org/ebooks/seneca/moral-letters-to-lucilius/richard-m-gummere/text",
+    "bookListing": {
+      "bookId": "reading-seneca-moral-letters-to-lucilius-richard-m-gummere",
+      "bookTitle": "Moral Letters to Lucilius",
+      "author": "Seneca",
+      "translator": "Richard M. Gummere",
+      "availability": "Full text available at the source. Check rights in your location."
+    }
+  },
+  {
+    "id": "reading-seneca-dialogues-aubrey-stewart",
+    "title": "Dialogues",
+    "type": "book",
+    "category": "Strategy & Philosophy",
+    "tags": [
+      "Dialogues",
+      "Seneca",
+      "Aubrey Stewart"
+    ],
+    "summary": "Full text available at the source. Check rights in your location.",
+    "keyTakeaway": "Read the complete work at the source.",
+    "actionSteps": [],
+    "timeMinutes": 2,
+    "difficulty": "Easy",
+    "sourceName": "Standard Ebooks",
+    "sourceUrl": "https://standardebooks.org/ebooks/seneca/dialogues/aubrey-stewart/text",
+    "bookListing": {
+      "bookId": "reading-seneca-dialogues-aubrey-stewart",
+      "bookTitle": "Dialogues",
+      "author": "Seneca",
+      "translator": "Aubrey Stewart",
+      "availability": "Full text available at the source. Check rights in your location."
+    }
+  },
+  {
+    "id": "reading-epictetus-discourses-george-long",
+    "title": "Discourses",
+    "type": "book",
+    "category": "Strategy & Philosophy",
+    "tags": [
+      "Discourses",
+      "Epictetus",
+      "George Long"
+    ],
+    "summary": "Full text available at the source. Check rights in your location.",
+    "keyTakeaway": "Read the complete work at the source.",
+    "actionSteps": [],
+    "timeMinutes": 2,
+    "difficulty": "Easy",
+    "sourceName": "Standard Ebooks",
+    "sourceUrl": "https://standardebooks.org/ebooks/epictetus/discourses/george-long/text",
+    "bookListing": {
+      "bookId": "reading-epictetus-discourses-george-long",
+      "bookTitle": "Discourses",
+      "author": "Epictetus",
+      "translator": "George Long",
+      "availability": "Full text available at the source. Check rights in your location."
+    }
+  },
+  {
+    "id": "reading-confucius-analects-james-legge",
+    "title": "Analects",
+    "type": "book",
+    "category": "Strategy & Philosophy",
+    "tags": [
+      "Analects",
+      "Confucius",
+      "James Legge"
+    ],
+    "summary": "Full text available at the source. Check rights in your location.",
+    "keyTakeaway": "Read the complete work at the source.",
+    "actionSteps": [],
+    "timeMinutes": 2,
+    "difficulty": "Easy",
+    "sourceName": "Standard Ebooks",
+    "sourceUrl": "https://standardebooks.org/ebooks/confucius/analects/james-legge/text",
+    "bookListing": {
+      "bookId": "reading-confucius-analects-james-legge",
+      "bookTitle": "Analects",
+      "author": "Confucius",
+      "translator": "James Legge",
+      "availability": "Full text available at the source. Check rights in your location."
+    }
+  },
+  {
+    "id": "reading-laozi-tao-te-ching-james-legge",
+    "title": "Tao Te Ching",
+    "type": "book",
+    "category": "Strategy & Philosophy",
+    "tags": [
+      "Tao Te Ching",
+      "Laozi",
+      "James Legge"
+    ],
+    "summary": "Full text available at the source. Check rights in your location.",
+    "keyTakeaway": "Read the complete work at the source.",
+    "actionSteps": [],
+    "timeMinutes": 2,
+    "difficulty": "Easy",
+    "sourceName": "Standard Ebooks",
+    "sourceUrl": "https://standardebooks.org/ebooks/laozi/tao-te-ching/james-legge/text",
+    "bookListing": {
+      "bookId": "reading-laozi-tao-te-ching-james-legge",
+      "bookTitle": "Tao Te Ching",
+      "author": "Laozi",
+      "translator": "James Legge",
+      "availability": "Full text available at the source. Check rights in your location."
+    }
+  },
+  {
+    "id": "reading-aristotle-nicomachean-ethics-f-h-peters",
+    "title": "Nicomachean Ethics",
+    "type": "book",
+    "category": "Strategy & Philosophy",
+    "tags": [
+      "Nicomachean Ethics",
+      "Aristotle",
+      "F. H. Peters"
+    ],
+    "summary": "Full text available at the source. Check rights in your location.",
+    "keyTakeaway": "Read the complete work at the source.",
+    "actionSteps": [],
+    "timeMinutes": 2,
+    "difficulty": "Easy",
+    "sourceName": "Standard Ebooks",
+    "sourceUrl": "https://standardebooks.org/ebooks/aristotle/nicomachean-ethics/f-h-peters/text",
+    "bookListing": {
+      "bookId": "reading-aristotle-nicomachean-ethics-f-h-peters",
+      "bookTitle": "Nicomachean Ethics",
+      "author": "Aristotle",
+      "translator": "F. H. Peters",
+      "availability": "Full text available at the source. Check rights in your location."
+    }
+  },
+  {
+    "id": "reading-plato-dialogues-benjamin-jowett",
+    "title": "Dialogues",
+    "type": "book",
+    "category": "Strategy & Philosophy",
+    "tags": [
+      "Dialogues",
+      "Plato",
+      "Benjamin Jowett"
+    ],
+    "summary": "Full text available at the source. Check rights in your location.",
+    "keyTakeaway": "Read the complete work at the source.",
+    "actionSteps": [],
+    "timeMinutes": 2,
+    "difficulty": "Easy",
+    "sourceName": "Standard Ebooks",
+    "sourceUrl": "https://standardebooks.org/ebooks/plato/dialogues/benjamin-jowett/text",
+    "bookListing": {
+      "bookId": "reading-plato-dialogues-benjamin-jowett",
+      "bookTitle": "Dialogues",
+      "author": "Plato",
+      "translator": "Benjamin Jowett",
+      "availability": "Full text available at the source. Check rights in your location."
+    }
+  },
+  {
+    "id": "reading-ralph-waldo-emerson-essays",
+    "title": "Essays",
+    "type": "book",
+    "category": "Strategy & Philosophy",
+    "tags": [
+      "Essays",
+      "Ralph Waldo Emerson"
+    ],
+    "summary": "Full text available at the source. Check rights in your location.",
+    "keyTakeaway": "Read the complete work at the source.",
+    "actionSteps": [],
+    "timeMinutes": 2,
+    "difficulty": "Easy",
+    "sourceName": "Standard Ebooks",
+    "sourceUrl": "https://standardebooks.org/ebooks/ralph-waldo-emerson/essays/text",
+    "bookListing": {
+      "bookId": "reading-ralph-waldo-emerson-essays",
+      "bookTitle": "Essays",
+      "author": "Ralph Waldo Emerson",
+      "availability": "Full text available at the source. Check rights in your location."
+    }
+  },
+  {
+    "id": "reading-john-stuart-mill-on-liberty",
+    "title": "On Liberty",
+    "type": "book",
+    "category": "Strategy & Philosophy",
+    "tags": [
+      "On Liberty",
+      "John Stuart Mill"
+    ],
+    "summary": "Full text available at the source. Check rights in your location.",
+    "keyTakeaway": "Read the complete work at the source.",
+    "actionSteps": [],
+    "timeMinutes": 2,
+    "difficulty": "Easy",
+    "sourceName": "Standard Ebooks",
+    "sourceUrl": "https://standardebooks.org/ebooks/john-stuart-mill/on-liberty/text",
+    "bookListing": {
+      "bookId": "reading-john-stuart-mill-on-liberty",
+      "bookTitle": "On Liberty",
+      "author": "John Stuart Mill",
+      "availability": "Full text available at the source. Check rights in your location."
+    }
+  },
+  {
+    "id": "reading-thomas-hobbes-leviathan",
+    "title": "Leviathan",
+    "type": "book",
+    "category": "Strategy & Philosophy",
+    "tags": [
+      "Leviathan",
+      "Thomas Hobbes"
+    ],
+    "summary": "Full text available at the source. Check rights in your location.",
+    "keyTakeaway": "Read the complete work at the source.",
+    "actionSteps": [],
+    "timeMinutes": 2,
+    "difficulty": "Easy",
+    "sourceName": "Standard Ebooks",
+    "sourceUrl": "https://standardebooks.org/ebooks/thomas-hobbes/leviathan/text",
+    "bookListing": {
+      "bookId": "reading-thomas-hobbes-leviathan",
+      "bookTitle": "Leviathan",
+      "author": "Thomas Hobbes",
+      "availability": "Full text available at the source. Check rights in your location."
+    }
+  },
+  {
+    "id": "reading-john-locke-two-treatises-of-government",
+    "title": "Two Treatises of Government",
+    "type": "book",
+    "category": "Strategy & Philosophy",
+    "tags": [
+      "Two Treatises of Government",
+      "John Locke"
+    ],
+    "summary": "Full text available at the source. Check rights in your location.",
+    "keyTakeaway": "Read the complete work at the source.",
+    "actionSteps": [],
+    "timeMinutes": 2,
+    "difficulty": "Easy",
+    "sourceName": "Standard Ebooks",
+    "sourceUrl": "https://standardebooks.org/ebooks/john-locke/two-treatises-of-government/text",
+    "bookListing": {
+      "bookId": "reading-john-locke-two-treatises-of-government",
+      "bookTitle": "Two Treatises of Government",
+      "author": "John Locke",
+      "availability": "Full text available at the source. Check rights in your location."
+    }
+  },
+  {
+    "id": "reading-john-locke-some-thoughts-concerning-education",
+    "title": "Some Thoughts Concerning Education",
+    "type": "book",
+    "category": "Strategy & Philosophy",
+    "tags": [
+      "Some Thoughts Concerning Education",
+      "John Locke"
+    ],
+    "summary": "Full text available at the source. Check rights in your location.",
+    "keyTakeaway": "Read the complete work at the source.",
+    "actionSteps": [],
+    "timeMinutes": 2,
+    "difficulty": "Easy",
+    "sourceName": "Standard Ebooks",
+    "sourceUrl": "https://standardebooks.org/ebooks/john-locke/some-thoughts-concerning-education/text",
+    "bookListing": {
+      "bookId": "reading-john-locke-some-thoughts-concerning-education",
+      "bookTitle": "Some Thoughts Concerning Education",
+      "author": "John Locke",
+      "availability": "Full text available at the source. Check rights in your location."
+    }
+  },
+  {
+    "id": "reading-david-hume-an-enquiry-concerning-human-understanding",
+    "title": "An Enquiry Concerning Human Understanding",
+    "type": "book",
+    "category": "Strategy & Philosophy",
+    "tags": [
+      "An Enquiry Concerning Human Understanding",
+      "David Hume"
+    ],
+    "summary": "Full text available at the source. Check rights in your location.",
+    "keyTakeaway": "Read the complete work at the source.",
+    "actionSteps": [],
+    "timeMinutes": 2,
+    "difficulty": "Easy",
+    "sourceName": "Standard Ebooks",
+    "sourceUrl": "https://standardebooks.org/ebooks/david-hume/an-enquiry-concerning-human-understanding/text",
+    "bookListing": {
+      "bookId": "reading-david-hume-an-enquiry-concerning-human-understanding",
+      "bookTitle": "An Enquiry Concerning Human Understanding",
+      "author": "David Hume",
+      "availability": "Full text available at the source. Check rights in your location."
+    }
+  },
+  {
+    "id": "reading-david-hume-an-enquiry-concerning-the-principles-of-morals",
+    "title": "An Enquiry Concerning the Principles of Morals",
+    "type": "book",
+    "category": "Strategy & Philosophy",
+    "tags": [
+      "An Enquiry Concerning the Principles of Morals",
+      "David Hume"
+    ],
+    "summary": "Full text available at the source. Check rights in your location.",
+    "keyTakeaway": "Read the complete work at the source.",
+    "actionSteps": [],
+    "timeMinutes": 2,
+    "difficulty": "Easy",
+    "sourceName": "Standard Ebooks",
+    "sourceUrl": "https://standardebooks.org/ebooks/david-hume/an-enquiry-concerning-the-principles-of-morals/text",
+    "bookListing": {
+      "bookId": "reading-david-hume-an-enquiry-concerning-the-principles-of-morals",
+      "bookTitle": "An Enquiry Concerning the Principles of Morals",
+      "author": "David Hume",
+      "availability": "Full text available at the source. Check rights in your location."
+    }
+  },
+  {
+    "id": "reading-david-hume-a-treatise-of-human-nature",
+    "title": "A Treatise of Human Nature",
+    "type": "book",
+    "category": "Strategy & Philosophy",
+    "tags": [
+      "A Treatise of Human Nature",
+      "David Hume"
+    ],
+    "summary": "Full text available at the source. Check rights in your location.",
+    "keyTakeaway": "Read the complete work at the source.",
+    "actionSteps": [],
+    "timeMinutes": 2,
+    "difficulty": "Easy",
+    "sourceName": "Standard Ebooks",
+    "sourceUrl": "https://standardebooks.org/ebooks/david-hume/a-treatise-of-human-nature/text",
+    "bookListing": {
+      "bookId": "reading-david-hume-a-treatise-of-human-nature",
+      "bookTitle": "A Treatise of Human Nature",
+      "author": "David Hume",
+      "availability": "Full text available at the source. Check rights in your location."
+    }
+  },
+  {
+    "id": "reading-adam-smith-the-wealth-of-nations",
+    "title": "The Wealth of Nations",
+    "type": "book",
+    "category": "Strategy & Philosophy",
+    "tags": [
+      "The Wealth of Nations",
+      "Adam Smith"
+    ],
+    "summary": "Full text available at the source. Check rights in your location.",
+    "keyTakeaway": "Read the complete work at the source.",
+    "actionSteps": [],
+    "timeMinutes": 2,
+    "difficulty": "Easy",
+    "sourceName": "Standard Ebooks",
+    "sourceUrl": "https://standardebooks.org/ebooks/adam-smith/the-wealth-of-nations/text",
+    "bookListing": {
+      "bookId": "reading-adam-smith-the-wealth-of-nations",
+      "bookTitle": "The Wealth of Nations",
+      "author": "Adam Smith",
+      "availability": "Full text available at the source. Check rights in your location."
+    }
+  },
+  {
+    "id": "reading-adam-smith-the-theory-of-moral-sentiments",
+    "title": "The Theory of Moral Sentiments",
+    "type": "book",
+    "category": "Strategy & Philosophy",
+    "tags": [
+      "The Theory of Moral Sentiments",
+      "Adam Smith"
+    ],
+    "summary": "Full text available at the source. Check rights in your location.",
+    "keyTakeaway": "Read the complete work at the source.",
+    "actionSteps": [],
+    "timeMinutes": 2,
+    "difficulty": "Easy",
+    "sourceName": "Standard Ebooks",
+    "sourceUrl": "https://standardebooks.org/ebooks/adam-smith/the-theory-of-moral-sentiments/text",
+    "bookListing": {
+      "bookId": "reading-adam-smith-the-theory-of-moral-sentiments",
+      "bookTitle": "The Theory of Moral Sentiments",
+      "author": "Adam Smith",
+      "availability": "Full text available at the source. Check rights in your location."
+    }
+  },
+  {
+    "id": "reading-friedrich-nietzsche-beyond-good-and-evil-helen-zimmern",
+    "title": "Beyond Good and Evil",
+    "type": "book",
+    "category": "Strategy & Philosophy",
+    "tags": [
+      "Beyond Good and Evil",
+      "Friedrich Nietzsche",
+      "Helen Zimmern"
+    ],
+    "summary": "Full text available at the source. Check rights in your location.",
+    "keyTakeaway": "Read the complete work at the source.",
+    "actionSteps": [],
+    "timeMinutes": 2,
+    "difficulty": "Easy",
+    "sourceName": "Standard Ebooks",
+    "sourceUrl": "https://standardebooks.org/ebooks/friedrich-nietzsche/beyond-good-and-evil/helen-zimmern/text",
+    "bookListing": {
+      "bookId": "reading-friedrich-nietzsche-beyond-good-and-evil-helen-zimmern",
+      "bookTitle": "Beyond Good and Evil",
+      "author": "Friedrich Nietzsche",
+      "translator": "Helen Zimmern",
+      "availability": "Full text available at the source. Check rights in your location."
+    }
+  },
+  {
+    "id": "reading-friedrich-nietzsche-thus-spake-zarathustra-thomas-common",
+    "title": "Thus Spake Zarathustra",
+    "type": "book",
+    "category": "Strategy & Philosophy",
+    "tags": [
+      "Thus Spake Zarathustra",
+      "Friedrich Nietzsche",
+      "Thomas Common"
+    ],
+    "summary": "Full text available at the source. Check rights in your location.",
+    "keyTakeaway": "Read the complete work at the source.",
+    "actionSteps": [],
+    "timeMinutes": 2,
+    "difficulty": "Easy",
+    "sourceName": "Standard Ebooks",
+    "sourceUrl": "https://standardebooks.org/ebooks/friedrich-nietzsche/thus-spake-zarathustra/thomas-common/text",
+    "bookListing": {
+      "bookId": "reading-friedrich-nietzsche-thus-spake-zarathustra-thomas-common",
+      "bookTitle": "Thus Spake Zarathustra",
+      "author": "Friedrich Nietzsche",
+      "translator": "Thomas Common",
+      "availability": "Full text available at the source. Check rights in your location."
+    }
+  },
+  {
+    "id": "reading-friedrich-nietzsche-the-genealogy-of-morals-horace-b-samuel",
+    "title": "The Genealogy of Morals",
+    "type": "book",
+    "category": "Strategy & Philosophy",
+    "tags": [
+      "The Genealogy of Morals",
+      "Friedrich Nietzsche",
+      "Horace B. Samuel"
+    ],
+    "summary": "Full text available at the source. Check rights in your location.",
+    "keyTakeaway": "Read the complete work at the source.",
+    "actionSteps": [],
+    "timeMinutes": 2,
+    "difficulty": "Easy",
+    "sourceName": "Standard Ebooks",
+    "sourceUrl": "https://standardebooks.org/ebooks/friedrich-nietzsche/the-genealogy-of-morals/horace-b-samuel/text",
+    "bookListing": {
+      "bookId": "reading-friedrich-nietzsche-the-genealogy-of-morals-horace-b-samuel",
+      "bookTitle": "The Genealogy of Morals",
+      "author": "Friedrich Nietzsche",
+      "translator": "Horace B. Samuel",
+      "availability": "Full text available at the source. Check rights in your location."
+    }
+  },
+  {
+    "id": "reading-boethius-the-consolation-of-philosophy-h-r-james",
+    "title": "The Consolation of Philosophy",
+    "type": "book",
+    "category": "Strategy & Philosophy",
+    "tags": [
+      "The Consolation of Philosophy",
+      "Boethius",
+      "H. R. James"
+    ],
+    "summary": "Full text available at the source. Check rights in your location.",
+    "keyTakeaway": "Read the complete work at the source.",
+    "actionSteps": [],
+    "timeMinutes": 2,
+    "difficulty": "Easy",
+    "sourceName": "Standard Ebooks",
+    "sourceUrl": "https://standardebooks.org/ebooks/boethius/the-consolation-of-philosophy/h-r-james/text",
+    "bookListing": {
+      "bookId": "reading-boethius-the-consolation-of-philosophy-h-r-james",
+      "bookTitle": "The Consolation of Philosophy",
+      "author": "Boethius",
+      "translator": "H. R. James",
+      "availability": "Full text available at the source. Check rights in your location."
+    }
+  },
+  {
+    "id": "reading-rene-descartes-philosophical-works-john-veitch",
+    "title": "Philosophical Works",
+    "type": "book",
+    "category": "Strategy & Philosophy",
+    "tags": [
+      "Philosophical Works",
+      "René Descartes",
+      "John Veitch"
+    ],
+    "summary": "Full text available at the source. Check rights in your location.",
+    "keyTakeaway": "Read the complete work at the source.",
+    "actionSteps": [],
+    "timeMinutes": 2,
+    "difficulty": "Easy",
+    "sourceName": "Standard Ebooks",
+    "sourceUrl": "https://standardebooks.org/ebooks/rene-descartes/philosophical-works/john-veitch/text",
+    "bookListing": {
+      "bookId": "reading-rene-descartes-philosophical-works-john-veitch",
+      "bookTitle": "Philosophical Works",
+      "author": "René Descartes",
+      "translator": "John Veitch",
+      "availability": "Full text available at the source. Check rights in your location."
+    }
+  },
+  {
+    "id": "reading-jean-jacques-rousseau-the-social-contract-g-d-h-cole",
+    "title": "The Social Contract",
+    "type": "book",
+    "category": "Strategy & Philosophy",
+    "tags": [
+      "The Social Contract",
+      "Jean-Jacques Rousseau",
+      "G. D. H. Cole"
+    ],
+    "summary": "Full text available at the source. Check rights in your location.",
+    "keyTakeaway": "Read the complete work at the source.",
+    "actionSteps": [],
+    "timeMinutes": 2,
+    "difficulty": "Easy",
+    "sourceName": "Standard Ebooks",
+    "sourceUrl": "https://standardebooks.org/ebooks/jean-jacques-rousseau/the-social-contract/g-d-h-cole/text",
+    "bookListing": {
+      "bookId": "reading-jean-jacques-rousseau-the-social-contract-g-d-h-cole",
+      "bookTitle": "The Social Contract",
+      "author": "Jean-Jacques Rousseau",
+      "translator": "G. D. H. Cole",
+      "availability": "Full text available at the source. Check rights in your location."
+    }
+  },
+  {
+    "id": "reading-edmund-burke-reflections-on-the-revolution-in-france",
+    "title": "Reflections on the Revolution in France",
+    "type": "book",
+    "category": "Strategy & Philosophy",
+    "tags": [
+      "Reflections on the Revolution in France",
+      "Edmund Burke"
+    ],
+    "summary": "Full text available at the source. Check rights in your location.",
+    "keyTakeaway": "Read the complete work at the source.",
+    "actionSteps": [],
+    "timeMinutes": 2,
+    "difficulty": "Easy",
+    "sourceName": "Standard Ebooks",
+    "sourceUrl": "https://standardebooks.org/ebooks/edmund-burke/reflections-on-the-revolution-in-france/text",
+    "bookListing": {
+      "bookId": "reading-edmund-burke-reflections-on-the-revolution-in-france",
+      "bookTitle": "Reflections on the Revolution in France",
+      "author": "Edmund Burke",
+      "availability": "Full text available at the source. Check rights in your location."
+    }
+  },
+  {
+    "id": "reading-william-james-pragmatism",
+    "title": "Pragmatism",
+    "type": "book",
+    "category": "Strategy & Philosophy",
+    "tags": [
+      "Pragmatism",
+      "William James"
+    ],
+    "summary": "Full text available at the source. Check rights in your location.",
+    "keyTakeaway": "Read the complete work at the source.",
+    "actionSteps": [],
+    "timeMinutes": 2,
+    "difficulty": "Easy",
+    "sourceName": "Standard Ebooks",
+    "sourceUrl": "https://standardebooks.org/ebooks/william-james/pragmatism/text",
+    "bookListing": {
+      "bookId": "reading-william-james-pragmatism",
+      "bookTitle": "Pragmatism",
+      "author": "William James",
+      "availability": "Full text available at the source. Check rights in your location."
+    }
+  },
+  {
+    "id": "reading-william-james-a-pluralistic-universe",
+    "title": "A Pluralistic Universe",
+    "type": "book",
+    "category": "Strategy & Philosophy",
+    "tags": [
+      "A Pluralistic Universe",
+      "William James"
+    ],
+    "summary": "Full text available at the source. Check rights in your location.",
+    "keyTakeaway": "Read the complete work at the source.",
+    "actionSteps": [],
+    "timeMinutes": 2,
+    "difficulty": "Easy",
+    "sourceName": "Standard Ebooks",
+    "sourceUrl": "https://standardebooks.org/ebooks/william-james/a-pluralistic-universe/text",
+    "bookListing": {
+      "bookId": "reading-william-james-a-pluralistic-universe",
+      "bookTitle": "A Pluralistic Universe",
+      "author": "William James",
+      "availability": "Full text available at the source. Check rights in your location."
+    }
+  },
+  {
+    "id": "reading-bertrand-russell-the-problems-of-philosophy",
+    "title": "The Problems of Philosophy",
+    "type": "book",
+    "category": "Strategy & Philosophy",
+    "tags": [
+      "The Problems of Philosophy",
+      "Bertrand Russell"
+    ],
+    "summary": "Full text available at the source. Check rights in your location.",
+    "keyTakeaway": "Read the complete work at the source.",
+    "actionSteps": [],
+    "timeMinutes": 2,
+    "difficulty": "Easy",
+    "sourceName": "Standard Ebooks",
+    "sourceUrl": "https://standardebooks.org/ebooks/bertrand-russell/the-problems-of-philosophy/text",
+    "bookListing": {
+      "bookId": "reading-bertrand-russell-the-problems-of-philosophy",
+      "bookTitle": "The Problems of Philosophy",
+      "author": "Bertrand Russell",
+      "availability": "Full text available at the source. Check rights in your location."
+    }
+  },
+  {
+    "id": "reading-cicero-tusculan-disputations-c-d-yonge",
+    "title": "Tusculan Disputations",
+    "type": "book",
+    "category": "Strategy & Philosophy",
+    "tags": [
+      "Tusculan Disputations",
+      "Cicero",
+      "C. D. Yonge"
+    ],
+    "summary": "Full text available at the source. Check rights in your location.",
+    "keyTakeaway": "Read the complete work at the source.",
+    "actionSteps": [],
+    "timeMinutes": 2,
+    "difficulty": "Easy",
+    "sourceName": "Standard Ebooks",
+    "sourceUrl": "https://standardebooks.org/ebooks/cicero/tusculan-disputations/c-d-yonge/text",
+    "bookListing": {
+      "bookId": "reading-cicero-tusculan-disputations-c-d-yonge",
+      "bookTitle": "Tusculan Disputations",
+      "author": "Cicero",
+      "translator": "C. D. Yonge",
+      "availability": "Full text available at the source. Check rights in your location."
+    }
+  },
+  {
+    "id": "reading-diogenes-laertius-the-lives-and-opinions-of-eminent-philosophers-c-d-yonge",
+    "title": "The Lives and Opinions of Eminent Philosophers",
+    "type": "book",
+    "category": "Strategy & Philosophy",
+    "tags": [
+      "The Lives and Opinions of Eminent Philosophers",
+      "Diogenes Laërtius",
+      "C. D. Yonge"
+    ],
+    "summary": "Full text available at the source. Check rights in your location.",
+    "keyTakeaway": "Read the complete work at the source.",
+    "actionSteps": [],
+    "timeMinutes": 2,
+    "difficulty": "Easy",
+    "sourceName": "Standard Ebooks",
+    "sourceUrl": "https://standardebooks.org/ebooks/diogenes-laertius/the-lives-and-opinions-of-eminent-philosophers/c-d-yonge/text",
+    "bookListing": {
+      "bookId": "reading-diogenes-laertius-the-lives-and-opinions-of-eminent-philosophers-c-d-yonge",
+      "bookTitle": "The Lives and Opinions of Eminent Philosophers",
+      "author": "Diogenes Laërtius",
+      "translator": "C. D. Yonge",
+      "availability": "Full text available at the source. Check rights in your location."
+    }
+  },
+  {
+    "id": "reading-gustave-le-bon-the-crowd-t-fisher-unwin-ltd",
+    "title": "The Crowd",
+    "type": "book",
+    "category": "Strategy & Philosophy",
+    "tags": [
+      "The Crowd",
+      "Gustave Le Bon"
+    ],
+    "summary": "Full text available at the source. Check rights in your location.",
+    "keyTakeaway": "Read the complete work at the source.",
+    "actionSteps": [],
+    "timeMinutes": 2,
+    "difficulty": "Easy",
+    "sourceName": "Standard Ebooks",
+    "sourceUrl": "https://standardebooks.org/ebooks/gustave-le-bon/the-crowd/t-fisher-unwin-ltd/text",
+    "bookListing": {
+      "bookId": "reading-gustave-le-bon-the-crowd-t-fisher-unwin-ltd",
+      "bookTitle": "The Crowd",
+      "author": "Gustave Le Bon",
+      "availability": "Full text available at the source. Check rights in your location."
+    }
+  },
+  {
+    "id": "reading-mary-parker-follett-the-new-state",
+    "title": "The New State",
+    "type": "book",
+    "category": "Strategy & Philosophy",
+    "tags": [
+      "The New State",
+      "Mary Parker Follett"
+    ],
+    "summary": "Full text available at the source. Check rights in your location.",
+    "keyTakeaway": "Read the complete work at the source.",
+    "actionSteps": [],
+    "timeMinutes": 2,
+    "difficulty": "Easy",
+    "sourceName": "Standard Ebooks",
+    "sourceUrl": "https://standardebooks.org/ebooks/mary-parker-follett/the-new-state/text",
+    "bookListing": {
+      "bookId": "reading-mary-parker-follett-the-new-state",
+      "bookTitle": "The New State",
+      "author": "Mary Parker Follett",
+      "availability": "Full text available at the source. Check rights in your location."
+    }
+  },
+  {
+    "id": "reading-jane-addams-democracy-and-social-ethics",
+    "title": "Democracy and Social Ethics",
+    "type": "book",
+    "category": "Strategy & Philosophy",
+    "tags": [
+      "Democracy and Social Ethics",
+      "Jane Addams"
+    ],
+    "summary": "Full text available at the source. Check rights in your location.",
+    "keyTakeaway": "Read the complete work at the source.",
+    "actionSteps": [],
+    "timeMinutes": 2,
+    "difficulty": "Easy",
+    "sourceName": "Standard Ebooks",
+    "sourceUrl": "https://standardebooks.org/ebooks/jane-addams/democracy-and-social-ethics/text",
+    "bookListing": {
+      "bookId": "reading-jane-addams-democracy-and-social-ethics",
+      "bookTitle": "Democracy and Social Ethics",
+      "author": "Jane Addams",
+      "availability": "Full text available at the source. Check rights in your location."
+    }
+  },
+  {
+    "id": "reading-john-dewey-human-nature-and-conduct",
+    "title": "Human Nature and Conduct",
+    "type": "book",
+    "category": "Strategy & Philosophy",
+    "tags": [
+      "Human Nature and Conduct",
+      "John Dewey"
+    ],
+    "summary": "Full text available at the source. Check rights in your location.",
+    "keyTakeaway": "Read the complete work at the source.",
+    "actionSteps": [],
+    "timeMinutes": 2,
+    "difficulty": "Easy",
+    "sourceName": "Standard Ebooks",
+    "sourceUrl": "https://standardebooks.org/ebooks/john-dewey/human-nature-and-conduct/text",
+    "bookListing": {
+      "bookId": "reading-john-dewey-human-nature-and-conduct",
+      "bookTitle": "Human Nature and Conduct",
+      "author": "John Dewey",
+      "availability": "Full text available at the source. Check rights in your location."
+    }
+  },
+  {
+    "id": "reading-john-dewey-democracy-and-education",
+    "title": "Democracy and Education",
+    "type": "book",
+    "category": "Strategy & Philosophy",
+    "tags": [
+      "Democracy and Education",
+      "John Dewey"
+    ],
+    "summary": "Full text available at the source. Check rights in your location.",
+    "keyTakeaway": "Read the complete work at the source.",
+    "actionSteps": [],
+    "timeMinutes": 2,
+    "difficulty": "Easy",
+    "sourceName": "Standard Ebooks",
+    "sourceUrl": "https://standardebooks.org/ebooks/john-dewey/democracy-and-education/text",
+    "bookListing": {
+      "bookId": "reading-john-dewey-democracy-and-education",
+      "bookTitle": "Democracy and Education",
+      "author": "John Dewey",
+      "availability": "Full text available at the source. Check rights in your location."
+    }
+  },
+  {
+    "id": "reading-john-dewey-the-public-and-its-problems",
+    "title": "The Public and Its Problems",
+    "type": "book",
+    "category": "Strategy & Philosophy",
+    "tags": [
+      "The Public and Its Problems",
+      "John Dewey"
+    ],
+    "summary": "Full text available at the source. Check rights in your location.",
+    "keyTakeaway": "Read the complete work at the source.",
+    "actionSteps": [],
+    "timeMinutes": 2,
+    "difficulty": "Easy",
+    "sourceName": "Standard Ebooks",
+    "sourceUrl": "https://standardebooks.org/ebooks/john-dewey/the-public-and-its-problems/text",
+    "bookListing": {
+      "bookId": "reading-john-dewey-the-public-and-its-problems",
+      "bookTitle": "The Public and Its Problems",
+      "author": "John Dewey",
+      "availability": "Full text available at the source. Check rights in your location."
+    }
+  },
+  {
+    "id": "reading-mary-wollstonecraft-a-vindication-of-the-rights-of-woman",
+    "title": "A Vindication of the Rights of Woman",
+    "type": "book",
+    "category": "Strategy & Philosophy",
+    "tags": [
+      "A Vindication of the Rights of Woman",
+      "Mary Wollstonecraft"
+    ],
+    "summary": "Full text available at the source. Check rights in your location.",
+    "keyTakeaway": "Read the complete work at the source.",
+    "actionSteps": [],
+    "timeMinutes": 2,
+    "difficulty": "Easy",
+    "sourceName": "Standard Ebooks",
+    "sourceUrl": "https://standardebooks.org/ebooks/mary-wollstonecraft/a-vindication-of-the-rights-of-woman/text",
+    "bookListing": {
+      "bookId": "reading-mary-wollstonecraft-a-vindication-of-the-rights-of-woman",
+      "bookTitle": "A Vindication of the Rights of Woman",
+      "author": "Mary Wollstonecraft",
+      "availability": "Full text available at the source. Check rights in your location."
+    }
+  },
+  {
+    "id": "reading-anna-julia-cooper-a-voice-from-the-south",
+    "title": "A Voice from the South",
+    "type": "book",
+    "category": "Strategy & Philosophy",
+    "tags": [
+      "A Voice from the South",
+      "Anna Julia Cooper"
+    ],
+    "summary": "Full text available at the source. Check rights in your location.",
+    "keyTakeaway": "Read the complete work at the source.",
+    "actionSteps": [],
+    "timeMinutes": 2,
+    "difficulty": "Easy",
+    "sourceName": "Standard Ebooks",
+    "sourceUrl": "https://standardebooks.org/ebooks/anna-julia-cooper/a-voice-from-the-south/text",
+    "bookListing": {
+      "bookId": "reading-anna-julia-cooper-a-voice-from-the-south",
+      "bookTitle": "A Voice from the South",
+      "author": "Anna Julia Cooper",
+      "availability": "Full text available at the source. Check rights in your location."
+    }
+  },
+  {
+    "id": "reading-alexander-hamilton_john-jay_james-madison-the-federalist-papers",
+    "title": "The Federalist Papers",
+    "type": "book",
+    "category": "Strategy & Philosophy",
+    "tags": [
+      "The Federalist Papers",
+      "Alexander Hamilton, James Madison, and John Jay"
+    ],
+    "summary": "Full text available at the source. Check rights in your location.",
+    "keyTakeaway": "Read the complete work at the source.",
+    "actionSteps": [],
+    "timeMinutes": 2,
+    "difficulty": "Easy",
+    "sourceName": "Standard Ebooks",
+    "sourceUrl": "https://standardebooks.org/ebooks/alexander-hamilton_john-jay_james-madison/the-federalist-papers/text",
+    "bookListing": {
+      "bookId": "reading-alexander-hamilton_john-jay_james-madison-the-federalist-papers",
+      "bookTitle": "The Federalist Papers",
+      "author": "Alexander Hamilton, James Madison, and John Jay",
+      "availability": "Full text available at the source. Check rights in your location."
+    }
+  },
+  {
+    "id": "reading-thorstein-veblen-the-theory-of-the-leisure-class",
+    "title": "The Theory of the Leisure Class",
+    "type": "book",
+    "category": "Strategy & Philosophy",
+    "tags": [
+      "The Theory of the Leisure Class",
+      "Thorstein Veblen"
+    ],
+    "summary": "Full text available at the source. Check rights in your location.",
+    "keyTakeaway": "Read the complete work at the source.",
+    "actionSteps": [],
+    "timeMinutes": 2,
+    "difficulty": "Easy",
+    "sourceName": "Standard Ebooks",
+    "sourceUrl": "https://standardebooks.org/ebooks/thorstein-veblen/the-theory-of-the-leisure-class/text",
+    "bookListing": {
+      "bookId": "reading-thorstein-veblen-the-theory-of-the-leisure-class",
+      "bookTitle": "The Theory of the Leisure Class",
+      "author": "Thorstein Veblen",
+      "availability": "Full text available at the source. Check rights in your location."
+    }
+  },
+  {
+    "id": "reading-charlotte-perkins-gilman-women-and-economics",
+    "title": "Women and Economics",
+    "type": "book",
+    "category": "Strategy & Philosophy",
+    "tags": [
+      "Women and Economics",
+      "Charlotte Perkins Gilman"
+    ],
+    "summary": "Full text available at the source. Check rights in your location.",
+    "keyTakeaway": "Read the complete work at the source.",
+    "actionSteps": [],
+    "timeMinutes": 2,
+    "difficulty": "Easy",
+    "sourceName": "Standard Ebooks",
+    "sourceUrl": "https://standardebooks.org/ebooks/charlotte-perkins-gilman/women-and-economics/text",
+    "bookListing": {
+      "bookId": "reading-charlotte-perkins-gilman-women-and-economics",
+      "bookTitle": "Women and Economics",
+      "author": "Charlotte Perkins Gilman",
+      "availability": "Full text available at the source. Check rights in your location."
+    }
+  },
+  {
+    "id": "reading-hilaire-belloc-the-servile-state",
+    "title": "The Servile State",
+    "type": "book",
+    "category": "Strategy & Philosophy",
+    "tags": [
+      "The Servile State",
+      "Hilaire Belloc"
+    ],
+    "summary": "Full text available at the source. Check rights in your location.",
+    "keyTakeaway": "Read the complete work at the source.",
+    "actionSteps": [],
+    "timeMinutes": 2,
+    "difficulty": "Easy",
+    "sourceName": "Standard Ebooks",
+    "sourceUrl": "https://standardebooks.org/ebooks/hilaire-belloc/the-servile-state/text",
+    "bookListing": {
+      "bookId": "reading-hilaire-belloc-the-servile-state",
+      "bookTitle": "The Servile State",
+      "author": "Hilaire Belloc",
+      "availability": "Full text available at the source. Check rights in your location."
+    }
+  },
+  {
+    "id": "reading-l-t-hobhouse-liberalism",
+    "title": "Liberalism",
+    "type": "book",
+    "category": "Strategy & Philosophy",
+    "tags": [
+      "Liberalism",
+      "L. T. Hobhouse"
+    ],
+    "summary": "Full text available at the source. Check rights in your location.",
+    "keyTakeaway": "Read the complete work at the source.",
+    "actionSteps": [],
+    "timeMinutes": 2,
+    "difficulty": "Easy",
+    "sourceName": "Standard Ebooks",
+    "sourceUrl": "https://standardebooks.org/ebooks/l-t-hobhouse/liberalism/text",
+    "bookListing": {
+      "bookId": "reading-l-t-hobhouse-liberalism",
+      "bookTitle": "Liberalism",
+      "author": "L. T. Hobhouse",
+      "availability": "Full text available at the source. Check rights in your location."
+    }
+  },
+  {
+    "id": "reading-matthew-arnold-culture-and-anarchy",
+    "title": "Culture and Anarchy",
+    "type": "book",
+    "category": "Strategy & Philosophy",
+    "tags": [
+      "Culture and Anarchy",
+      "Matthew Arnold"
+    ],
+    "summary": "Full text available at the source. Check rights in your location.",
+    "keyTakeaway": "Read the complete work at the source.",
+    "actionSteps": [],
+    "timeMinutes": 2,
+    "difficulty": "Easy",
+    "sourceName": "Standard Ebooks",
+    "sourceUrl": "https://standardebooks.org/ebooks/matthew-arnold/culture-and-anarchy/text",
+    "bookListing": {
+      "bookId": "reading-matthew-arnold-culture-and-anarchy",
+      "bookTitle": "Culture and Anarchy",
+      "author": "Matthew Arnold",
+      "availability": "Full text available at the source. Check rights in your location."
+    }
+  },
+  {
+    "id": "reading-peter-kropotkin-mutual-aid",
+    "title": "Mutual Aid",
+    "type": "book",
+    "category": "Strategy & Philosophy",
+    "tags": [
+      "Mutual Aid",
+      "Peter Kropotkin"
+    ],
+    "summary": "Full text available at the source. Check rights in your location.",
+    "keyTakeaway": "Read the complete work at the source.",
+    "actionSteps": [],
+    "timeMinutes": 2,
+    "difficulty": "Easy",
+    "sourceName": "Standard Ebooks",
+    "sourceUrl": "https://standardebooks.org/ebooks/peter-kropotkin/mutual-aid/text",
+    "bookListing": {
+      "bookId": "reading-peter-kropotkin-mutual-aid",
+      "bookTitle": "Mutual Aid",
+      "author": "Peter Kropotkin",
+      "availability": "Full text available at the source. Check rights in your location."
+    }
+  },
+  {
+    "id": "reading-peter-kropotkin-the-conquest-of-bread-chapman-and-hall",
+    "title": "The Conquest of Bread",
+    "type": "book",
+    "category": "Strategy & Philosophy",
+    "tags": [
+      "The Conquest of Bread",
+      "Peter Kropotkin"
+    ],
+    "summary": "Full text available at the source. Check rights in your location.",
+    "keyTakeaway": "Read the complete work at the source.",
+    "actionSteps": [],
+    "timeMinutes": 2,
+    "difficulty": "Easy",
+    "sourceName": "Standard Ebooks",
+    "sourceUrl": "https://standardebooks.org/ebooks/peter-kropotkin/the-conquest-of-bread/chapman-and-hall/text",
+    "bookListing": {
+      "bookId": "reading-peter-kropotkin-the-conquest-of-bread-chapman-and-hall",
+      "bookTitle": "The Conquest of Bread",
+      "author": "Peter Kropotkin",
+      "availability": "Full text available at the source. Check rights in your location."
+    }
+  },
+  {
+    "id": "reading-augustine-of-hippo-the-city-of-god-marcus-dods_george-wilson_j-j-smith",
+    "title": "The City of God",
+    "type": "book",
+    "category": "Strategy & Philosophy",
+    "tags": [
+      "The City of God",
+      "Augustine of Hippo"
+    ],
+    "summary": "Full text available at the source. Check rights in your location.",
+    "keyTakeaway": "Read the complete work at the source.",
+    "actionSteps": [],
+    "timeMinutes": 2,
+    "difficulty": "Easy",
+    "sourceName": "Standard Ebooks",
+    "sourceUrl": "https://standardebooks.org/ebooks/augustine-of-hippo/the-city-of-god/marcus-dods_george-wilson_j-j-smith/text",
+    "bookListing": {
+      "bookId": "reading-augustine-of-hippo-the-city-of-god-marcus-dods_george-wilson_j-j-smith",
+      "bookTitle": "The City of God",
+      "author": "Augustine of Hippo",
+      "availability": "Full text available at the source. Check rights in your location."
+    }
+  },
+  {
+    "id": "reading-the-48-laws-of-power",
+    "title": "The 48 Laws of Power",
+    "type": "book",
+    "category": "Strategy & Philosophy",
+    "tags": [
+      "The 48 Laws of Power",
+      "Robert Greene"
+    ],
+    "summary": "Copyrighted work. The link opens a book record, not full text.",
+    "keyTakeaway": "View the book record at the source.",
+    "actionSteps": [],
+    "timeMinutes": 2,
+    "difficulty": "Easy",
+    "sourceName": "Open Library",
+    "sourceUrl": "https://openlibrary.org/books/OL8631581M/The_48_Laws_of_Power",
+    "bookListing": {
+      "bookId": "reading-the-48-laws-of-power",
+      "bookTitle": "The 48 Laws of Power",
+      "author": "Robert Greene",
+      "availability": "Copyrighted work. The link opens a book record, not full text.",
+      "recordOnly": true
+    }
+  }
+]

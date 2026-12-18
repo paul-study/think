@@ -3,6 +3,8 @@ import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 import source from './catalog-source.mjs';
+import passages from './book-passages.mjs';
+import readingList from './reading-list.mjs';
 
 const root = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
 const output = path.join(root, 'public', 'data');
@@ -141,6 +143,38 @@ for (const item of editorial) {
   if (old?.sourceUrl && ((item.sourceName === 'Open Library' && item.sourceUrl.includes('/search?'))
     || (item.sourceName === 'Wikipedia' && !wikipediaUrls.has(item.id)))) item.sourceUrl = old.sourceUrl;
   byId.set(item.id, item);
+}
+
+for (const item of passages) {
+  const { passage } = item;
+  if (!item.id || !item.title || !item.category || !item.summary || !item.keyTakeaway
+      || !item.sourceUrl?.startsWith('https://') || !passage?.bookId || !passage.bookTitle
+      || !passage.author || !passage.location || !passage.text || !passage.rights) {
+    throw new Error(`Incomplete book passage: ${item.id}`);
+  }
+  if (editorialIds.has(item.id)) throw new Error(`Duplicate id: ${item.id}`);
+  editorialIds.add(item.id);
+  byId.set(item.id, {
+    ...item, type: 'book', tags: [passage.bookTitle, passage.author, 'Passage'],
+    actionSteps: [], timeMinutes: 2, difficulty: 'Easy', sourceName: passage.bookTitle,
+  });
+}
+
+for (const book of readingList) {
+  if (!book.id || !book.title || !book.author || !book.url?.startsWith('https://')
+      || !book.source || !book.availability) throw new Error(`Incomplete book listing: ${book.id}`);
+  if (editorialIds.has(book.id)) throw new Error(`Duplicate id: ${book.id}`);
+  editorialIds.add(book.id);
+  byId.set(book.id, {
+    id: book.id, title: book.title, type: 'book', category: 'Strategy & Philosophy',
+    tags: [book.title, book.author, ...(book.translator ? [book.translator] : [])],
+    summary: book.availability,
+    keyTakeaway: book.recordOnly ? 'View the book record at the source.' : 'Read the complete work at the source.',
+    actionSteps: [], timeMinutes: 2, difficulty: 'Easy', sourceName: book.source, sourceUrl: book.url,
+    bookListing: { bookId: book.id, bookTitle: book.title, author: book.author,
+      ...(book.translator ? { translator: book.translator } : {}),
+      availability: book.availability, ...(book.recordOnly ? { recordOnly: true } : {}) },
+  });
 }
 
 let wikiFetched = 0;

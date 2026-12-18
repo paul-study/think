@@ -1,6 +1,25 @@
 export type ItemType = 'insight' | 'action' | 'mental-model' | 'book' | 'skill' | 'concept'
 export type Difficulty = 'Easy' | 'Medium' | 'Stretch'
 
+export interface BookPassage {
+  bookId: string
+  bookTitle: string
+  author: string
+  translator?: string
+  location: string
+  text: string
+  rights: string
+}
+
+export interface BookListing {
+  bookId: string
+  bookTitle: string
+  author: string
+  translator?: string
+  availability: string
+  recordOnly?: boolean
+}
+
 export interface SmartItem {
   id: string
   title: string
@@ -14,24 +33,6 @@ export interface SmartItem {
   difficulty: Difficulty
   sourceName: string
   sourceUrl?: string
-  isUserCreated?: boolean
-}
-
-export interface Stash {
-  id: string
-  name: string
-  description: string
-  emoji: string
-  itemIds: string[]
-  createdAt: string
-}
-
-export interface ActionLog {
-  queue: string[]
-  checkedSteps: Record<string, number[]>
-  completed: string[]
-  completionDates: string[]
-  completedByDate: Record<string, string[]>
-  notes: Record<string, string>
-  readDates: Record<string, string[]>
+  passage?: BookPassage
+  bookListing?: BookListing
 }
